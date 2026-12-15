@@ -1,1407 +1,817 @@
 {
-  "updated_ny": "2026-12-12 01:20:06",
-  "updated_amman": "2026-12-12 09:20:06",
-  "session_date": "2026-12-11",
-  "requested": 93,
-  "scanned": 91,
+  "updated_ny": "2026-12-15 05:32:02",
+  "updated_amman": "2026-12-15 13:32:02",
+  "session_date": "2026-12-14",
+  "requested": 92,
+  "scanned": 92,
   "waiting": 0,
-  "buy_count": 35,
-  "sell_count": 30,
+  "buy_count": 20,
+  "sell_count": 38,
   "active_today": [
     "AAL",
-    "AES",
     "ANT",
-    "AVGO",
+    "BAC",
+    "BMY",
+    "CDE",
     "CIFR",
     "CRWV",
     "F",
     "GRAB",
     "HBAN",
+    "HL",
     "INTC",
     "IREN",
     "NFLX",
     "NIO",
-    "NOK",
-    "NU",
     "NVDA",
+    "ORCL",
     "RIG",
-    "SHOP",
     "SNDK",
     "SOFI",
     "SPCX",
     "STLA",
-    "TEVA",
-    "VALE",
+    "T",
+    "USAR",
     "WULF"
   ],
   "errors": [],
   "opportunities": [
     {
-      "ticker": "SPCX",
-      "session_date": "2026-12-11",
+      "ticker": "SBUX",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 144.86,
-      "open_high": 139.59,
-      "open_low": 137.23,
-      "open_range": 2.36,
-      "vwap": 141.26,
-      "ema200": 139.08,
+      "price": 104.43,
+      "open_high": 104.04,
+      "open_low": 103.13,
+      "open_range": 0.91,
+      "vwap": 103.85,
+      "ema200": 104.29,
       "above_ema200": true,
-      "entry_price": 142.94,
-      "change_pct": 1.34,
-      "day_change_pct": 4.47,
-      "volume": 148543774,
+      "entry_price": 104.09,
+      "change_pct": 0.33,
+      "day_change_pct": 1.17,
+      "volume": 8042964,
       "targets": [
-        144.3,
-        149.01,
-        153.73,
-        158.44,
-        163.15
-      ],
-      "targets_hit": 1,
-      "next_target": 149.01,
-      "next_target_pct": 2.87,
-      "last_signal_time": "15:50",
-      "bars_since_signal": 1,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:00",
-          "price": 139.73
-        },
-        {
-          "kind": "Sell",
-          "time": "11:45",
-          "price": 140.09
-        },
-        {
-          "kind": "Buy",
-          "time": "12:00",
-          "price": 141.35
-        },
-        {
-          "kind": "Sell",
-          "time": "12:30",
-          "price": 140.39
-        },
-        {
-          "kind": "Buy",
-          "time": "13:20",
-          "price": 140.97
-        },
-        {
-          "kind": "Sell",
-          "time": "14:20",
-          "price": 140.63
-        },
-        {
-          "kind": "Buy",
-          "time": "15:50",
-          "price": 142.94
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "AMD",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 419.48,
-      "open_high": 409.51,
-      "open_low": 402.74,
-      "open_range": 6.77,
-      "vwap": 416.19,
-      "ema200": 419.8,
-      "above_ema200": false,
-      "entry_price": 417.19,
-      "change_pct": 0.55,
-      "day_change_pct": 2.81,
-      "volume": 19628004,
-      "targets": [
-        423.05,
-        436.59,
-        450.13,
-        463.67,
-        477.21
-      ],
-      "targets_hit": 1,
-      "next_target": 436.59,
-      "next_target_pct": 4.08,
-      "last_signal_time": "15:35",
-      "bars_since_signal": 4,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:45",
-          "price": 409.98
-        },
-        {
-          "kind": "Sell",
-          "time": "09:55",
-          "price": 405.04
-        },
-        {
-          "kind": "Buy",
-          "time": "10:20",
-          "price": 414.28
-        },
-        {
-          "kind": "Sell",
-          "time": "15:00",
-          "price": 415.77
-        },
-        {
-          "kind": "Buy",
-          "time": "15:35",
-          "price": 417.19
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "AAL",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 12.91,
-      "open_high": 12.52,
-      "open_low": 12.26,
-      "open_range": 0.26,
-      "vwap": 12.87,
-      "ema200": 12.46,
-      "above_ema200": true,
-      "entry_price": 12.92,
-      "change_pct": -0.1,
-      "day_change_pct": 3.69,
-      "volume": 85507335,
-      "targets": [
-        13.04,
-        13.56,
-        14.08,
-        14.6,
-        15.12
-      ],
-      "targets_hit": 1,
-      "next_target": 13.56,
-      "next_target_pct": 5.03,
-      "last_signal_time": "15:35",
-      "bars_since_signal": 4,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:35",
-          "price": 12.6
-        },
-        {
-          "kind": "Sell",
-          "time": "15:10",
-          "price": 12.86
-        },
-        {
-          "kind": "Buy",
-          "time": "15:35",
-          "price": 12.92
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "MRVL",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 148.98,
-      "open_high": 145.61,
-      "open_low": 142.59,
-      "open_range": 3.02,
-      "vwap": 147.31,
-      "ema200": 148.32,
-      "above_ema200": true,
-      "entry_price": 148.16,
-      "change_pct": 0.55,
-      "day_change_pct": 2.77,
-      "volume": 15205512,
-      "targets": [
-        151.65,
-        157.7,
-        163.74,
-        169.78,
-        175.82
+        105.86,
+        107.68,
+        109.5,
+        111.32,
+        113.14
       ],
       "targets_hit": 0,
-      "next_target": 151.65,
-      "next_target_pct": 1.8,
-      "last_signal_time": "15:30",
-      "bars_since_signal": 5,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:45",
-          "price": 145.72
-        },
-        {
-          "kind": "Sell",
-          "time": "15:10",
-          "price": 146.85
-        },
-        {
-          "kind": "Buy",
-          "time": "15:30",
-          "price": 148.16
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "SHOP",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 161.45,
-      "open_high": 150.0,
-      "open_low": 146.65,
-      "open_range": 3.35,
-      "vwap": 157.53,
-      "ema200": 152.92,
-      "above_ema200": true,
-      "entry_price": 155.38,
-      "change_pct": 3.9,
-      "day_change_pct": 10.02,
-      "volume": 24629674,
-      "targets": [
-        156.7,
-        163.4,
-        170.1,
-        176.8,
-        183.5
-      ],
-      "targets_hit": 1,
-      "next_target": 163.4,
-      "next_target_pct": 1.21,
+      "next_target": 105.86,
+      "next_target_pct": 1.37,
       "last_signal_time": "14:30",
       "bars_since_signal": 17,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:50",
-          "price": 150.14
-        },
-        {
-          "kind": "Sell",
-          "time": "13:50",
-          "price": 154.7
-        },
-        {
-          "kind": "Buy",
           "time": "14:30",
-          "price": 155.38
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "NFLX",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 61.88,
-      "open_high": 59.55,
-      "open_low": 58.81,
-      "open_range": 0.74,
-      "vwap": 61.33,
-      "ema200": 60.63,
-      "above_ema200": true,
-      "entry_price": 61.17,
-      "change_pct": 1.17,
-      "day_change_pct": 4.34,
-      "volume": 48108080,
-      "targets": [
-        61.03,
-        62.51,
-        63.99,
-        65.47,
-        66.95
-      ],
-      "targets_hit": 2,
-      "next_target": 63.99,
-      "next_target_pct": 3.41,
-      "last_signal_time": "12:25",
-      "bars_since_signal": 42,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:40",
-          "price": 60.09
-        },
-        {
-          "kind": "Sell",
-          "time": "11:45",
-          "price": 60.11
-        },
-        {
-          "kind": "Buy",
-          "time": "12:25",
-          "price": 61.17
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "ADBE",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 207.9,
-      "open_high": 202.79,
-      "open_low": 198.9,
-      "open_range": 3.89,
-      "vwap": 205.87,
-      "ema200": 206.63,
-      "above_ema200": true,
-      "entry_price": 205.48,
-      "change_pct": 1.18,
-      "day_change_pct": 3.31,
-      "volume": 6897622,
-      "targets": [
-        210.58,
-        218.37,
-        226.16,
-        233.95,
-        241.74
-      ],
-      "targets_hit": 0,
-      "next_target": 210.58,
-      "next_target_pct": 1.29,
-      "last_signal_time": "11:30",
-      "bars_since_signal": 53,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:45",
-          "price": 204.33
-        },
-        {
-          "kind": "Sell",
-          "time": "11:05",
-          "price": 203.89
-        },
-        {
-          "kind": "Buy",
-          "time": "11:30",
-          "price": 205.48
+          "price": 104.09
         }
       ],
       "active": false
     },
     {
-      "ticker": "C",
-      "session_date": "2026-12-11",
+      "ticker": "BA",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 107.69,
-      "open_high": 108.85,
-      "open_low": 107.56,
-      "open_range": 1.29,
-      "vwap": 108.07,
-      "ema200": 109.79,
+      "price": 151.18,
+      "open_high": 154.0,
+      "open_low": 150.06,
+      "open_range": 3.94,
+      "vwap": 152.39,
+      "ema200": 156.25,
       "above_ema200": false,
-      "entry_price": 108.96,
-      "change_pct": -1.17,
-      "day_change_pct": -0.47,
-      "volume": 10562565,
+      "entry_price": 154.07,
+      "change_pct": -1.87,
+      "day_change_pct": -1.71,
+      "volume": 16769041,
       "targets": [
-        111.43,
-        114.01,
-        116.59,
-        119.17,
-        121.75
+        161.88,
+        169.76,
+        177.64,
+        185.52,
+        193.4
       ],
       "targets_hit": 0,
-      "next_target": 111.43,
-      "next_target_pct": 3.47,
-      "last_signal_time": "11:30",
-      "bars_since_signal": 53,
+      "next_target": 161.88,
+      "next_target_pct": 7.08,
+      "last_signal_time": "13:15",
+      "bars_since_signal": 32,
       "signals": [
         {
           "kind": "Buy",
-          "time": "11:30",
-          "price": 108.96
+          "time": "13:15",
+          "price": 154.07
         }
       ],
       "active": false
     },
     {
-      "ticker": "NOK",
-      "session_date": "2026-12-11",
+      "ticker": "MCD",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 7.46,
-      "open_high": 7.56,
-      "open_low": 7.49,
-      "open_range": 0.07,
-      "vwap": 7.48,
-      "ema200": 7.61,
-      "above_ema200": false,
-      "entry_price": 7.56,
-      "change_pct": -1.36,
-      "day_change_pct": -0.8,
-      "volume": 53928779,
-      "targets": [
-        7.7,
-        7.84,
-        7.98,
-        8.12,
-        8.26
-      ],
-      "targets_hit": 0,
-      "next_target": 7.7,
-      "next_target_pct": 3.22,
-      "last_signal_time": "11:30",
-      "bars_since_signal": 53,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:30",
-          "price": 7.56
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "ARM",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 157.22,
-      "open_high": 153.84,
-      "open_low": 151.02,
-      "open_range": 2.82,
-      "vwap": 155.03,
-      "ema200": 155.77,
+      "price": 287.52,
+      "open_high": 287.0,
+      "open_low": 285.29,
+      "open_range": 1.71,
+      "vwap": 287.38,
+      "ema200": 286.07,
       "above_ema200": true,
-      "entry_price": 155.49,
-      "change_pct": 1.11,
-      "day_change_pct": 2.87,
-      "volume": 3320496,
+      "entry_price": 287.31,
+      "change_pct": 0.07,
+      "day_change_pct": 0.24,
+      "volume": 3726401,
       "targets": [
-        159.48,
-        165.12,
-        170.76,
-        176.4,
-        182.04
+        290.43,
+        293.86,
+        297.29,
+        300.72,
+        304.15
       ],
       "targets_hit": 0,
-      "next_target": 159.48,
-      "next_target_pct": 1.44,
-      "last_signal_time": "11:20",
-      "bars_since_signal": 55,
+      "next_target": 290.43,
+      "next_target_pct": 1.01,
+      "last_signal_time": "12:30",
+      "bars_since_signal": 41,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:50",
-          "price": 154.36
-        },
-        {
-          "kind": "Sell",
           "time": "09:55",
-          "price": 151.59
+          "price": 287.3
+        },
+        {
+          "kind": "Sell",
+          "time": "12:05",
+          "price": 287.0
         },
         {
           "kind": "Buy",
-          "time": "11:20",
-          "price": 155.49
+          "time": "12:10",
+          "price": 287.37
+        },
+        {
+          "kind": "Sell",
+          "time": "12:20",
+          "price": 287.06
+        },
+        {
+          "kind": "Buy",
+          "time": "12:30",
+          "price": 287.31
         }
       ],
       "active": false
     },
     {
-      "ticker": "NVDA",
-      "session_date": "2026-12-11",
+      "ticker": "LLY",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 127.44,
-      "open_high": 126.48,
-      "open_low": 125.0,
-      "open_range": 1.48,
-      "vwap": 126.34,
-      "ema200": 127.94,
+      "price": 1362.92,
+      "open_high": 1374.89,
+      "open_low": 1360.48,
+      "open_range": 14.41,
+      "vwap": 1365.15,
+      "ema200": 1375.56,
       "above_ema200": false,
-      "entry_price": 126.6,
-      "change_pct": 0.66,
-      "day_change_pct": 1.37,
-      "volume": 299948895,
+      "entry_price": 1377.19,
+      "change_pct": -1.04,
+      "day_change_pct": -0.44,
+      "volume": 3683823,
       "targets": [
-        129.44,
-        132.4,
-        135.36,
-        138.32,
-        141.28
+        1403.71,
+        1432.53,
+        1461.35,
+        1490.17,
+        1518.99
       ],
       "targets_hit": 0,
-      "next_target": 129.44,
-      "next_target_pct": 1.57,
+      "next_target": 1403.71,
+      "next_target_pct": 2.99,
       "last_signal_time": "11:15",
       "bars_since_signal": 56,
       "signals": [
         {
           "kind": "Buy",
           "time": "11:15",
-          "price": 126.6
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "QCOM",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 155.78,
-      "open_high": 154.55,
-      "open_low": 152.27,
-      "open_range": 2.28,
-      "vwap": 155.34,
-      "ema200": 155.73,
-      "above_ema200": true,
-      "entry_price": 154.81,
-      "change_pct": 0.63,
-      "day_change_pct": 1.69,
-      "volume": 4965750,
-      "targets": [
-        159.11,
-        163.67,
-        168.23,
-        172.79,
-        177.35
-      ],
-      "targets_hit": 0,
-      "next_target": 159.11,
-      "next_target_pct": 2.14,
-      "last_signal_time": "11:15",
-      "bars_since_signal": 56,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:15",
-          "price": 154.81
+          "price": 1377.19
         }
       ],
       "active": false
     },
     {
-      "ticker": "PFE",
-      "session_date": "2026-12-11",
+      "ticker": "SCHW",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 27.82,
-      "open_high": 28.17,
-      "open_low": 28.01,
-      "open_range": 0.16,
-      "vwap": 28.01,
-      "ema200": 28.22,
+      "price": 91.04,
+      "open_high": 91.5,
+      "open_low": 90.36,
+      "open_range": 1.14,
+      "vwap": 91.26,
+      "ema200": 91.56,
       "above_ema200": false,
-      "entry_price": 28.18,
-      "change_pct": -1.3,
-      "day_change_pct": -0.98,
-      "volume": 19964730,
+      "entry_price": 91.65,
+      "change_pct": -0.67,
+      "day_change_pct": 0.41,
+      "volume": 9173347,
       "targets": [
-        28.48,
-        28.79,
-        29.1,
-        29.41,
-        29.72
+        93.79,
+        96.08,
+        98.37,
+        100.66,
+        102.95
       ],
       "targets_hit": 0,
-      "next_target": 28.48,
-      "next_target_pct": 2.37,
-      "last_signal_time": "11:15",
-      "bars_since_signal": 56,
+      "next_target": 93.79,
+      "next_target_pct": 3.02,
+      "last_signal_time": "11:10",
+      "bars_since_signal": 57,
       "signals": [
         {
           "kind": "Buy",
-          "time": "11:15",
-          "price": 28.18
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "ABBV",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 290.74,
-      "open_high": 294.32,
-      "open_low": 292.0,
-      "open_range": 2.32,
-      "vwap": 292.58,
-      "ema200": 291.62,
-      "above_ema200": false,
-      "entry_price": 294.64,
-      "change_pct": -1.32,
-      "day_change_pct": -0.76,
-      "volume": 2422687,
-      "targets": [
-        298.95,
-        303.59,
-        308.22,
-        312.85,
-        317.49
-      ],
-      "targets_hit": 0,
-      "next_target": 298.95,
-      "next_target_pct": 2.82,
-      "last_signal_time": "11:05",
-      "bars_since_signal": 58,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:05",
-          "price": 294.64
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "RBLX",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 71.58,
-      "open_high": 73.61,
-      "open_low": 71.01,
-      "open_range": 2.6,
-      "vwap": 72.4,
-      "ema200": 70.72,
-      "above_ema200": true,
-      "entry_price": 73.98,
-      "change_pct": -3.24,
-      "day_change_pct": -0.9,
-      "volume": 10762378,
-      "targets": [
-        78.8,
-        83.99,
-        89.18,
-        94.37,
-        99.56
-      ],
-      "targets_hit": 0,
-      "next_target": 78.8,
-      "next_target_pct": 10.08,
-      "last_signal_time": "11:05",
-      "bars_since_signal": 58,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:05",
-          "price": 73.98
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "TEVA",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 37.23,
-      "open_high": 37.69,
-      "open_low": 36.9,
-      "open_range": 0.79,
-      "vwap": 37.35,
-      "ema200": 37.84,
-      "above_ema200": false,
-      "entry_price": 37.72,
-      "change_pct": -1.3,
-      "day_change_pct": -1.01,
-      "volume": 15156135,
-      "targets": [
-        39.27,
-        40.85,
-        42.43,
-        44.01,
-        45.59
-      ],
-      "targets_hit": 0,
-      "next_target": 39.27,
-      "next_target_pct": 5.48,
-      "last_signal_time": "11:00",
-      "bars_since_signal": 59,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:00",
-          "price": 37.72
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "SNAP",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 5.41,
-      "open_high": 5.41,
-      "open_low": 5.14,
-      "open_range": 0.27,
-      "vwap": 5.38,
-      "ema200": 5.32,
-      "above_ema200": true,
-      "entry_price": 5.42,
-      "change_pct": -0.18,
-      "day_change_pct": 5.25,
-      "volume": 22416688,
-      "targets": [
-        5.95,
-        6.49,
-        7.03,
-        7.57,
-        8.11
-      ],
-      "targets_hit": 0,
-      "next_target": 5.95,
-      "next_target_pct": 9.98,
-      "last_signal_time": "10:50",
-      "bars_since_signal": 61,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:50",
-          "price": 5.42
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "STLA",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 3.35,
-      "open_high": 3.37,
-      "open_low": 3.28,
-      "open_range": 0.09,
-      "vwap": 3.34,
-      "ema200": 3.3,
-      "above_ema200": true,
-      "entry_price": 3.38,
-      "change_pct": -1.1,
-      "day_change_pct": 1.98,
-      "volume": 51067409,
-      "targets": [
-        3.56,
-        3.75,
-        3.94,
-        4.13,
-        4.32
-      ],
-      "targets_hit": 0,
-      "next_target": 3.56,
-      "next_target_pct": 6.43,
-      "last_signal_time": "10:50",
-      "bars_since_signal": 61,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:50",
-          "price": 3.38
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "COIN",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 97.52,
-      "open_high": 100.0,
-      "open_low": 98.88,
-      "open_range": 1.12,
-      "vwap": 98.54,
-      "ema200": 99.81,
-      "above_ema200": false,
-      "entry_price": 100.22,
-      "change_pct": -2.7,
-      "day_change_pct": -2.04,
-      "volume": 5307691,
-      "targets": [
-        102.24,
-        104.48,
-        106.72,
-        108.96,
-        111.2
-      ],
-      "targets_hit": 0,
-      "next_target": 102.24,
-      "next_target_pct": 4.84,
-      "last_signal_time": "10:50",
-      "bars_since_signal": 61,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:50",
-          "price": 100.22
+          "time": "11:10",
+          "price": 91.65
         }
       ],
       "active": false
     },
     {
       "ticker": "PLTR",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 179.81,
-      "open_high": 178.29,
-      "open_low": 174.5,
-      "open_range": 3.79,
-      "vwap": 178.57,
-      "ema200": 181.62,
+      "price": 175.9,
+      "open_high": 181.45,
+      "open_low": 176.84,
+      "open_range": 4.61,
+      "vwap": 178.78,
+      "ema200": 179.84,
       "above_ema200": false,
-      "entry_price": 178.48,
-      "change_pct": 0.75,
-      "day_change_pct": 0.86,
-      "volume": 14046591,
+      "entry_price": 181.64,
+      "change_pct": -3.16,
+      "day_change_pct": -1.73,
+      "volume": 12612448,
       "targets": [
-        185.86,
-        193.43,
-        201.0,
-        208.57,
-        216.14
+        190.66,
+        199.87,
+        209.08,
+        218.29,
+        227.5
       ],
       "targets_hit": 0,
-      "next_target": 185.86,
-      "next_target_pct": 3.36,
-      "last_signal_time": "10:45",
-      "bars_since_signal": 62,
+      "next_target": 190.66,
+      "next_target_pct": 8.39,
+      "last_signal_time": "11:00",
+      "bars_since_signal": 59,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:45",
-          "price": 178.48
+          "time": "09:35",
+          "price": 182.4
+        },
+        {
+          "kind": "Sell",
+          "time": "09:50",
+          "price": 180.66
+        },
+        {
+          "kind": "Buy",
+          "time": "10:15",
+          "price": 182.18
+        },
+        {
+          "kind": "Sell",
+          "time": "10:50",
+          "price": 180.84
+        },
+        {
+          "kind": "Buy",
+          "time": "11:00",
+          "price": 181.64
         }
       ],
       "active": false
-    },
-    {
-      "ticker": "HBAN",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 12.62,
-      "open_high": 13.25,
-      "open_low": 12.98,
-      "open_range": 0.27,
-      "vwap": 12.97,
-      "ema200": 13.4,
-      "above_ema200": false,
-      "entry_price": 13.26,
-      "change_pct": -4.83,
-      "day_change_pct": -3.15,
-      "volume": 108839678,
-      "targets": [
-        13.78,
-        14.31,
-        14.84,
-        15.37,
-        15.9
-      ],
-      "targets_hit": 0,
-      "next_target": 13.78,
-      "next_target_pct": 9.19,
-      "last_signal_time": "10:35",
-      "bars_since_signal": 64,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:35",
-          "price": 13.26
-        }
-      ],
-      "active": true
     },
     {
       "ticker": "AVGO",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 350.8,
-      "open_high": 337.86,
-      "open_low": 329.58,
-      "open_range": 8.29,
-      "vwap": 343.8,
-      "ema200": 333.94,
+      "price": 348.11,
+      "open_high": 362.51,
+      "open_low": 351.78,
+      "open_range": 10.73,
+      "vwap": 357.4,
+      "ema200": 345.57,
       "above_ema200": true,
-      "entry_price": 338.13,
-      "change_pct": 3.75,
-      "day_change_pct": 6.25,
-      "volume": 43657781,
+      "entry_price": 363.25,
+      "change_pct": -4.17,
+      "day_change_pct": -1.4,
+      "volume": 26495061,
       "targets": [
-        354.43,
-        371.01,
-        387.58,
-        404.15,
-        420.72
+        383.96,
+        405.41,
+        426.86,
+        448.31,
+        469.76
       ],
       "targets_hit": 0,
-      "next_target": 354.43,
-      "next_target_pct": 1.04,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
+      "next_target": 383.96,
+      "next_target_pct": 10.3,
+      "last_signal_time": "11:00",
+      "bars_since_signal": 59,
       "signals": [
         {
           "kind": "Buy",
+          "time": "09:35",
+          "price": 365.8
+        },
+        {
+          "kind": "Sell",
           "time": "10:30",
-          "price": 338.13
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "META",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 687.48,
-      "open_high": 677.44,
-      "open_low": 666.36,
-      "open_range": 11.08,
-      "vwap": 680.58,
-      "ema200": 667.79,
-      "above_ema200": true,
-      "entry_price": 678.11,
-      "change_pct": 1.38,
-      "day_change_pct": 3.05,
-      "volume": 31765572,
-      "targets": [
-        699.6,
-        721.76,
-        743.92,
-        766.08,
-        788.24
-      ],
-      "targets_hit": 0,
-      "next_target": 699.6,
-      "next_target_pct": 1.76,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
-      "signals": [
+          "price": 361.57
+        },
         {
           "kind": "Buy",
-          "time": "10:30",
-          "price": 678.11
+          "time": "11:00",
+          "price": 363.25
         }
       ],
       "active": false
     },
     {
-      "ticker": "AMZN",
-      "session_date": "2026-12-11",
+      "ticker": "RIOT",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 252.22,
-      "open_high": 253.94,
-      "open_low": 250.77,
-      "open_range": 3.17,
-      "vwap": 253.05,
-      "ema200": 253.61,
+      "price": 16.16,
+      "open_high": 16.85,
+      "open_low": 16.31,
+      "open_range": 0.54,
+      "vwap": 16.37,
+      "ema200": 16.84,
       "above_ema200": false,
-      "entry_price": 254.56,
-      "change_pct": -0.92,
-      "day_change_pct": 0.49,
-      "volume": 22939928,
+      "entry_price": 16.98,
+      "change_pct": -4.86,
+      "day_change_pct": -1.25,
+      "volume": 13765832,
       "targets": [
-        260.28,
-        266.62,
-        272.96,
-        279.3,
-        285.64
+        17.93,
+        19.01,
+        20.09,
+        21.17,
+        22.25
       ],
       "targets_hit": 0,
-      "next_target": 260.28,
-      "next_target_pct": 3.2,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
+      "next_target": 17.93,
+      "next_target_pct": 10.99,
+      "last_signal_time": "10:15",
+      "bars_since_signal": 68,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:30",
-          "price": 254.56
+          "time": "09:50",
+          "price": 16.93
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 16.72
+        },
+        {
+          "kind": "Buy",
+          "time": "10:15",
+          "price": 16.98
         }
       ],
       "active": false
     },
     {
-      "ticker": "ORCL",
-      "session_date": "2026-12-11",
+      "ticker": "JNJ",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 97.2,
-      "open_high": 98.16,
-      "open_low": 95.35,
-      "open_range": 2.81,
-      "vwap": 97.75,
-      "ema200": 97.71,
+      "price": 259.55,
+      "open_high": 256.6,
+      "open_low": 254.28,
+      "open_range": 2.32,
+      "vwap": 259.3,
+      "ema200": 260.62,
       "above_ema200": false,
-      "entry_price": 98.17,
-      "change_pct": -0.98,
-      "day_change_pct": 1.24,
-      "volume": 23274807,
+      "entry_price": 257.94,
+      "change_pct": 0.62,
+      "day_change_pct": 1.36,
+      "volume": 6639551,
       "targets": [
-        103.78,
-        109.4,
-        115.02,
-        120.64,
-        126.26
-      ],
-      "targets_hit": 0,
-      "next_target": 103.78,
-      "next_target_pct": 6.77,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 98.17
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "DIS",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 131.7,
-      "open_high": 133.34,
-      "open_low": 132.51,
-      "open_range": 0.83,
-      "vwap": 132.64,
-      "ema200": 132.7,
-      "above_ema200": false,
-      "entry_price": 133.69,
-      "change_pct": -1.49,
-      "day_change_pct": -0.61,
-      "volume": 6229926,
-      "targets": [
-        135.0,
-        136.66,
-        138.32,
-        139.98,
-        141.64
-      ],
-      "targets_hit": 0,
-      "next_target": 135.0,
-      "next_target_pct": 2.51,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 133.69
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "HOOD",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 67.11,
-      "open_high": 68.37,
-      "open_low": 67.22,
-      "open_range": 1.15,
-      "vwap": 67.52,
-      "ema200": 68.88,
-      "above_ema200": false,
-      "entry_price": 68.43,
-      "change_pct": -1.93,
-      "day_change_pct": -0.86,
-      "volume": 14338199,
-      "targets": [
-        70.67,
-        72.97,
-        75.27,
-        77.57,
-        79.87
-      ],
-      "targets_hit": 0,
-      "next_target": 70.67,
-      "next_target_pct": 5.3,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 68.43
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "ANT",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 121.72,
-      "open_high": 119.99,
-      "open_low": 117.07,
-      "open_range": 2.92,
-      "vwap": 119.29,
-      "ema200": 118.74,
-      "above_ema200": true,
-      "entry_price": 120.18,
-      "change_pct": 1.28,
-      "day_change_pct": 3.55,
-      "volume": 86897651,
-      "targets": [
-        125.83,
-        131.67,
-        137.51,
-        143.35,
-        149.19
-      ],
-      "targets_hit": 0,
-      "next_target": 125.83,
-      "next_target_pct": 3.38,
-      "last_signal_time": "10:25",
-      "bars_since_signal": 66,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:25",
-          "price": 120.18
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "PYPL",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 55.47,
-      "open_high": 54.91,
-      "open_low": 54.51,
-      "open_range": 0.4,
-      "vwap": 55.35,
-      "ema200": 55.64,
-      "above_ema200": false,
-      "entry_price": 54.92,
-      "change_pct": 0.99,
-      "day_change_pct": 1.59,
-      "volume": 5031814,
-      "targets": [
-        55.71,
-        56.51,
-        57.31,
-        58.11,
-        58.91
+        261.24,
+        265.88,
+        270.52,
+        275.16,
+        279.8
       ],
       "targets_hit": 1,
-      "next_target": 56.51,
-      "next_target_pct": 1.87,
-      "last_signal_time": "10:25",
-      "bars_since_signal": 66,
+      "next_target": 265.88,
+      "next_target_pct": 2.44,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:25",
-          "price": 54.92
+          "time": "09:55",
+          "price": 257.94
         }
       ],
       "active": false
     },
     {
-      "ticker": "AFRM",
-      "session_date": "2026-12-11",
+      "ticker": "PFE",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 66.19,
-      "open_high": 64.01,
-      "open_low": 62.6,
-      "open_range": 1.41,
-      "vwap": 65.63,
-      "ema200": 63.97,
-      "above_ema200": true,
-      "entry_price": 64.33,
-      "change_pct": 2.89,
-      "day_change_pct": 3.91,
-      "volume": 6126952,
+      "price": 27.94,
+      "open_high": 27.76,
+      "open_low": 27.51,
+      "open_range": 0.25,
+      "vwap": 27.79,
+      "ema200": 27.99,
+      "above_ema200": false,
+      "entry_price": 27.82,
+      "change_pct": 0.43,
+      "day_change_pct": 0.9,
+      "volume": 33817277,
       "targets": [
-        66.83,
-        69.65,
-        72.47,
-        75.29,
-        78.11
-      ],
-      "targets_hit": 1,
-      "next_target": 69.65,
-      "next_target_pct": 5.23,
-      "last_signal_time": "10:20",
-      "bars_since_signal": 67,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:20",
-          "price": 64.33
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MU",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 756.48,
-      "open_high": 744.0,
-      "open_low": 722.41,
-      "open_range": 21.59,
-      "vwap": 748.33,
-      "ema200": 737.93,
-      "above_ema200": true,
-      "entry_price": 750.34,
-      "change_pct": 0.82,
-      "day_change_pct": 3.93,
-      "volume": 56555757,
-      "targets": [
-        787.18,
-        830.36,
-        873.54,
-        916.72,
-        959.9
+        28.26,
+        28.76,
+        29.26,
+        29.76,
+        30.26
       ],
       "targets_hit": 0,
-      "next_target": 787.18,
-      "next_target_pct": 4.06,
-      "last_signal_time": "10:20",
-      "bars_since_signal": 67,
+      "next_target": 28.26,
+      "next_target_pct": 1.15,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:20",
-          "price": 750.34
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "QQQ",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 640.41,
-      "open_high": 636.58,
-      "open_low": 633.16,
-      "open_range": 3.42,
-      "vwap": 639.33,
-      "ema200": 642.01,
-      "above_ema200": false,
-      "entry_price": 637.22,
-      "change_pct": 0.5,
-      "day_change_pct": 1.07,
-      "volume": 49084856,
-      "targets": [
-        643.41,
-        650.24,
-        657.07,
-        663.9,
-        670.73
-      ],
-      "targets_hit": 1,
-      "next_target": 650.24,
-      "next_target_pct": 1.53,
-      "last_signal_time": "10:20",
-      "bars_since_signal": 67,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:20",
-          "price": 637.22
+          "time": "09:55",
+          "price": 27.82
         }
       ],
       "active": false
     },
     {
       "ticker": "GME",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 20.8,
-      "open_high": 22.53,
-      "open_low": 21.62,
-      "open_range": 0.91,
-      "vwap": 21.54,
-      "ema200": 23.38,
+      "price": 20.17,
+      "open_high": 20.92,
+      "open_low": 20.54,
+      "open_range": 0.38,
+      "vwap": 20.37,
+      "ema200": 21.79,
       "above_ema200": false,
-      "entry_price": 22.68,
-      "change_pct": -8.29,
-      "day_change_pct": -4.01,
-      "volume": 59944497,
+      "entry_price": 20.93,
+      "change_pct": -3.68,
+      "day_change_pct": -2.63,
+      "volume": 22590335,
       "targets": [
-        24.35,
-        26.17,
-        27.99,
-        29.81,
-        31.63
+        21.69,
+        22.46,
+        23.23,
+        23.99,
+        24.76
       ],
       "targets_hit": 0,
-      "next_target": 24.35,
-      "next_target_pct": 17.07,
-      "last_signal_time": "10:05",
-      "bars_since_signal": 70,
+      "next_target": 21.69,
+      "next_target_pct": 7.56,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:05",
-          "price": 22.68
+          "time": "09:55",
+          "price": 20.93
         }
       ],
       "active": false
     },
     {
-      "ticker": "RIVN",
-      "session_date": "2026-12-11",
+      "ticker": "MA",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 11.98,
-      "open_high": 11.35,
-      "open_low": 11.03,
-      "open_range": 0.32,
-      "vwap": 11.69,
-      "ema200": 11.53,
-      "above_ema200": true,
-      "entry_price": 11.41,
-      "change_pct": 4.99,
-      "day_change_pct": 8.61,
-      "volume": 36797478,
+      "price": 656.58,
+      "open_high": 662.59,
+      "open_low": 658.71,
+      "open_range": 3.88,
+      "vwap": 658.43,
+      "ema200": 662.1,
+      "above_ema200": false,
+      "entry_price": 663.07,
+      "change_pct": -0.98,
+      "day_change_pct": -0.69,
+      "volume": 1973010,
       "targets": [
-        11.99,
-        12.63,
-        13.27,
-        13.91,
-        14.55
+        670.35,
+        678.11,
+        685.87,
+        693.63,
+        701.39
       ],
-      "targets_hit": 1,
-      "next_target": 12.63,
-      "next_target_pct": 5.38,
+      "targets_hit": 0,
+      "next_target": 670.35,
+      "next_target_pct": 2.1,
+      "last_signal_time": "09:45",
+      "bars_since_signal": 74,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 663.07
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "META",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 659.06,
+      "open_high": 689.58,
+      "open_low": 678.41,
+      "open_range": 11.17,
+      "vwap": 673.37,
+      "ema200": 667.69,
+      "above_ema200": false,
+      "entry_price": 689.84,
+      "change_pct": -4.46,
+      "day_change_pct": -4.08,
+      "volume": 13731837,
+      "targets": [
+        711.92,
+        734.26,
+        756.6,
+        778.94,
+        801.28
+      ],
+      "targets_hit": 0,
+      "next_target": 711.92,
+      "next_target_pct": 8.02,
+      "last_signal_time": "09:45",
+      "bars_since_signal": 74,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 689.84
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "USAR",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 5.4,
+      "open_high": 5.59,
+      "open_low": 5.43,
+      "open_range": 0.16,
+      "vwap": 5.45,
+      "ema200": 5.93,
+      "above_ema200": false,
+      "entry_price": 5.66,
+      "change_pct": -4.68,
+      "day_change_pct": -2.0,
+      "volume": 52310402,
+      "targets": [
+        5.91,
+        6.23,
+        6.55,
+        6.87,
+        7.19
+      ],
+      "targets_hit": 0,
+      "next_target": 5.91,
+      "next_target_pct": 9.44,
+      "last_signal_time": "09:45",
+      "bars_since_signal": 74,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 5.66
+        }
+      ],
+      "active": true
+    },
+    {
+      "ticker": "CIFR",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 6.41,
+      "open_high": 6.76,
+      "open_low": 6.4,
+      "open_range": 0.36,
+      "vwap": 6.47,
+      "ema200": 6.7,
+      "above_ema200": false,
+      "entry_price": 6.82,
+      "change_pct": -6.02,
+      "day_change_pct": -1.61,
+      "volume": 44986307,
+      "targets": [
+        7.48,
+        8.2,
+        8.92,
+        9.64,
+        10.36
+      ],
+      "targets_hit": 0,
+      "next_target": 7.48,
+      "next_target_pct": 16.78,
       "last_signal_time": "09:40",
       "bars_since_signal": 75,
       "signals": [
         {
           "kind": "Buy",
           "time": "09:40",
-          "price": 11.41
+          "price": 6.82
         }
       ],
-      "active": false
+      "active": true
     },
     {
-      "ticker": "UNH",
-      "session_date": "2026-12-11",
+      "ticker": "WULF",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 341.65,
-      "open_high": 345.53,
-      "open_low": 343.23,
-      "open_range": 2.3,
-      "vwap": 342.24,
-      "ema200": 347.8,
+      "price": 8.7,
+      "open_high": 9.52,
+      "open_low": 9.2,
+      "open_range": 0.31,
+      "vwap": 8.89,
+      "ema200": 9.37,
       "above_ema200": false,
-      "entry_price": 345.6,
-      "change_pct": -1.14,
-      "day_change_pct": -1.11,
-      "volume": 4862215,
+      "entry_price": 9.53,
+      "change_pct": -8.71,
+      "day_change_pct": -8.08,
+      "volume": 64382581,
       "targets": [
-        350.13,
-        354.73,
-        359.33,
-        363.93,
-        368.53
+        10.14,
+        10.76,
+        11.38,
+        12.0,
+        12.62
       ],
       "targets_hit": 0,
-      "next_target": 350.13,
-      "next_target_pct": 2.48,
+      "next_target": 10.14,
+      "next_target_pct": 16.49,
       "last_signal_time": "09:40",
       "bars_since_signal": 75,
       "signals": [
         {
           "kind": "Buy",
           "time": "09:40",
-          "price": 345.6
+          "price": 9.53
+        }
+      ],
+      "active": true
+    },
+    {
+      "ticker": "GE",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 338.51,
+      "open_high": 342.04,
+      "open_low": 337.1,
+      "open_range": 4.94,
+      "vwap": 340.17,
+      "ema200": 341.23,
+      "above_ema200": false,
+      "entry_price": 342.94,
+      "change_pct": -1.29,
+      "day_change_pct": -0.44,
+      "volume": 4228403,
+      "targets": [
+        351.93,
+        361.81,
+        371.7,
+        381.58,
+        391.47
+      ],
+      "targets_hit": 0,
+      "next_target": 351.93,
+      "next_target_pct": 3.96,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 342.94
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "COIN",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 94.66,
+      "open_high": 99.16,
+      "open_low": 97.49,
+      "open_range": 1.67,
+      "vwap": 96.44,
+      "ema200": 97.9,
+      "above_ema200": false,
+      "entry_price": 99.21,
+      "change_pct": -4.58,
+      "day_change_pct": -2.98,
+      "volume": 5888669,
+      "targets": [
+        102.5,
+        105.84,
+        109.18,
+        112.52,
+        115.86
+      ],
+      "targets_hit": 0,
+      "next_target": 102.5,
+      "next_target_pct": 8.28,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 99.21
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "AFRM",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 64.57,
+      "open_high": 67.45,
+      "open_low": 66.26,
+      "open_range": 1.19,
+      "vwap": 65.51,
+      "ema200": 64.63,
+      "above_ema200": false,
+      "entry_price": 67.74,
+      "change_pct": -4.68,
+      "day_change_pct": -4.27,
+      "volume": 3780486,
+      "targets": [
+        69.83,
+        72.21,
+        74.59,
+        76.97,
+        79.35
+      ],
+      "targets_hit": 0,
+      "next_target": 69.83,
+      "next_target_pct": 8.15,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 67.74
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MARA",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 4.39,
+      "open_high": 4.67,
+      "open_low": 4.46,
+      "open_range": 0.21,
+      "vwap": 4.44,
+      "ema200": 4.64,
+      "above_ema200": false,
+      "entry_price": 4.69,
+      "change_pct": -6.58,
+      "day_change_pct": -3.01,
+      "volume": 38686751,
+      "targets": [
+        5.09,
+        5.5,
+        5.92,
+        6.34,
+        6.75
+      ],
+      "targets_hit": 0,
+      "next_target": 5.09,
+      "next_target_pct": 16.0,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 4.69
         }
       ],
       "active": false
@@ -1410,637 +820,738 @@
   "all": [
     {
       "ticker": "AAL",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 12.91,
-      "open_high": 12.52,
-      "open_low": 12.26,
-      "open_range": 0.26,
-      "vwap": 12.87,
-      "ema200": 12.46,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 12.71,
+      "open_high": 13.0,
+      "open_low": 12.84,
+      "open_range": 0.16,
+      "vwap": 12.8,
+      "ema200": 12.64,
       "above_ema200": true,
-      "entry_price": 12.92,
-      "change_pct": -0.1,
-      "day_change_pct": 3.69,
-      "volume": 85507335,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.85,
+      "volume": 53235838,
       "targets": [
-        13.04,
-        13.56,
-        14.08,
-        14.6,
-        15.12
+        13.32,
+        13.64,
+        13.96,
+        14.28,
+        14.6
       ],
-      "targets_hit": 1,
-      "next_target": 13.56,
-      "next_target_pct": 5.03,
-      "last_signal_time": "15:35",
-      "bars_since_signal": 4,
+      "targets_hit": 0,
+      "next_target": 13.32,
+      "next_target_pct": 4.8,
+      "last_signal_time": "09:50",
+      "bars_since_signal": 73,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:35",
-          "price": 12.6
+          "time": "09:45",
+          "price": 13.03
         },
         {
           "kind": "Sell",
-          "time": "15:10",
-          "price": 12.86
-        },
-        {
-          "kind": "Buy",
-          "time": "15:35",
-          "price": 12.92
+          "time": "09:50",
+          "price": 12.87
         }
       ],
       "active": true
     },
     {
-      "ticker": "ABBV",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 290.74,
-      "open_high": 294.32,
-      "open_low": 292.0,
-      "open_range": 2.32,
-      "vwap": 292.58,
-      "ema200": 291.62,
+      "ticker": "AAPL",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 332.6,
+      "open_high": 340.18,
+      "open_low": 337.52,
+      "open_range": 2.66,
+      "vwap": 334.67,
+      "ema200": 338.51,
       "above_ema200": false,
-      "entry_price": 294.64,
-      "change_pct": -1.32,
-      "day_change_pct": -0.76,
-      "volume": 2422687,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.1,
+      "volume": 37462957,
       "targets": [
-        298.95,
-        303.59,
-        308.22,
-        312.85,
-        317.49
+        345.5,
+        350.82,
+        356.14,
+        361.46,
+        366.78
       ],
       "targets_hit": 0,
-      "next_target": 298.95,
-      "next_target_pct": 2.82,
-      "last_signal_time": "11:05",
-      "bars_since_signal": 58,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:05",
-          "price": 294.64
-        }
+      "next_target": 345.5,
+      "next_target_pct": 3.88,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": false
+    },
+    {
+      "ticker": "ABBV",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 286.56,
+      "open_high": 291.8,
+      "open_low": 289.59,
+      "open_range": 2.21,
+      "vwap": 288.24,
+      "ema200": 289.65,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.49,
+      "volume": 6104853,
+      "targets": [
+        296.22,
+        300.64,
+        305.06,
+        309.48,
+        313.9
       ],
+      "targets_hit": 0,
+      "next_target": 296.22,
+      "next_target_pct": 3.37,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "ADBE",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 207.9,
-      "open_high": 202.79,
-      "open_low": 198.9,
-      "open_range": 3.89,
-      "vwap": 205.87,
-      "ema200": 206.63,
-      "above_ema200": true,
-      "entry_price": 205.48,
-      "change_pct": 1.18,
-      "day_change_pct": 3.31,
-      "volume": 6897622,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 204.94,
+      "open_high": 210.75,
+      "open_low": 207.35,
+      "open_range": 3.4,
+      "vwap": 207.16,
+      "ema200": 206.59,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.24,
+      "volume": 4223357,
       "targets": [
-        210.58,
-        218.37,
-        226.16,
-        233.95,
-        241.74
+        217.55,
+        224.35,
+        231.15,
+        237.95,
+        244.75
       ],
       "targets_hit": 0,
-      "next_target": 210.58,
-      "next_target_pct": 1.29,
-      "last_signal_time": "11:30",
-      "bars_since_signal": 53,
+      "next_target": 217.55,
+      "next_target_pct": 6.15,
+      "last_signal_time": "09:50",
+      "bars_since_signal": 73,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:45",
-          "price": 204.33
+          "time": "09:40",
+          "price": 212.4
         },
         {
           "kind": "Sell",
-          "time": "11:05",
-          "price": 203.89
-        },
-        {
-          "kind": "Buy",
-          "time": "11:30",
-          "price": 205.48
+          "time": "09:50",
+          "price": 209.91
         }
       ],
       "active": false
     },
     {
       "ticker": "AFRM",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 66.19,
-      "open_high": 64.01,
-      "open_low": 62.6,
-      "open_range": 1.41,
-      "vwap": 65.63,
-      "ema200": 63.97,
-      "above_ema200": true,
-      "entry_price": 64.33,
-      "change_pct": 2.89,
-      "day_change_pct": 3.91,
-      "volume": 6126952,
+      "price": 64.57,
+      "open_high": 67.45,
+      "open_low": 66.26,
+      "open_range": 1.19,
+      "vwap": 65.51,
+      "ema200": 64.63,
+      "above_ema200": false,
+      "entry_price": 67.74,
+      "change_pct": -4.68,
+      "day_change_pct": -4.27,
+      "volume": 3780486,
       "targets": [
-        66.83,
-        69.65,
-        72.47,
-        75.29,
-        78.11
+        69.83,
+        72.21,
+        74.59,
+        76.97,
+        79.35
       ],
-      "targets_hit": 1,
-      "next_target": 69.65,
-      "next_target_pct": 5.23,
-      "last_signal_time": "10:20",
-      "bars_since_signal": 67,
+      "targets_hit": 0,
+      "next_target": 69.83,
+      "next_target_pct": 8.15,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:20",
-          "price": 64.33
+          "time": "09:35",
+          "price": 67.74
         }
       ],
       "active": false
     },
     {
       "ticker": "AMD",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 419.48,
-      "open_high": 409.51,
-      "open_low": 402.74,
-      "open_range": 6.77,
-      "vwap": 416.19,
-      "ema200": 419.8,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 408.37,
+      "open_high": 426.3,
+      "open_low": 415.31,
+      "open_range": 10.99,
+      "vwap": 422.61,
+      "ema200": 419.67,
       "above_ema200": false,
-      "entry_price": 417.19,
-      "change_pct": 0.55,
-      "day_change_pct": 2.81,
-      "volume": 19628004,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.11,
+      "volume": 20416273,
       "targets": [
-        423.05,
-        436.59,
-        450.13,
-        463.67,
-        477.21
+        448.28,
+        470.26,
+        492.24,
+        514.22,
+        536.2
       ],
-      "targets_hit": 1,
-      "next_target": 436.59,
-      "next_target_pct": 4.08,
-      "last_signal_time": "15:35",
-      "bars_since_signal": 4,
+      "targets_hit": 0,
+      "next_target": 448.28,
+      "next_target_pct": 9.77,
+      "last_signal_time": "10:50",
+      "bars_since_signal": 61,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:45",
-          "price": 409.98
+          "time": "09:35",
+          "price": 428.16
         },
         {
           "kind": "Sell",
-          "time": "09:55",
-          "price": 405.04
-        },
-        {
-          "kind": "Buy",
-          "time": "10:20",
-          "price": 414.28
-        },
-        {
-          "kind": "Sell",
-          "time": "15:00",
-          "price": 415.77
-        },
-        {
-          "kind": "Buy",
-          "time": "15:35",
-          "price": 417.19
+          "time": "10:50",
+          "price": 430.39
         }
       ],
       "active": false
     },
     {
       "ticker": "AMZN",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 252.22,
-      "open_high": 253.94,
-      "open_low": 250.77,
-      "open_range": 3.17,
-      "vwap": 253.05,
-      "ema200": 253.61,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 253.26,
+      "open_high": 253.06,
+      "open_low": 250.74,
+      "open_range": 2.32,
+      "vwap": 253.96,
+      "ema200": 253.76,
       "above_ema200": false,
-      "entry_price": 254.56,
-      "change_pct": -0.92,
-      "day_change_pct": 0.49,
-      "volume": 22939928,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": 0.09,
+      "volume": 30513745,
       "targets": [
-        260.28,
-        266.62,
-        272.96,
-        279.3,
-        285.64
+        257.7,
+        262.34,
+        266.98,
+        271.62,
+        276.26
       ],
       "targets_hit": 0,
-      "next_target": 260.28,
-      "next_target_pct": 3.2,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
+      "next_target": 257.7,
+      "next_target_pct": 1.75,
+      "last_signal_time": "10:45",
+      "bars_since_signal": 62,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:30",
-          "price": 254.56
+          "time": "09:35",
+          "price": 253.41
+        },
+        {
+          "kind": "Sell",
+          "time": "10:45",
+          "price": 254.47
         }
       ],
       "active": false
     },
     {
       "ticker": "ANT",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 121.72,
-      "open_high": 119.99,
-      "open_low": 117.07,
-      "open_range": 2.92,
-      "vwap": 119.29,
-      "ema200": 118.74,
-      "above_ema200": true,
-      "entry_price": 120.18,
-      "change_pct": 1.28,
-      "day_change_pct": 3.55,
-      "volume": 86897651,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 123.11,
+      "open_high": 120.45,
+      "open_low": 117.25,
+      "open_range": 3.2,
+      "vwap": 125.88,
+      "ema200": 123.15,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": 4.15,
+      "volume": 146028434,
       "targets": [
-        125.83,
-        131.67,
-        137.51,
-        143.35,
-        149.19
+        126.85,
+        133.25,
+        139.65,
+        146.05,
+        152.45
       ],
-      "targets_hit": 0,
-      "next_target": 125.83,
-      "next_target_pct": 3.38,
-      "last_signal_time": "10:25",
-      "bars_since_signal": 66,
+      "targets_hit": 1,
+      "next_target": 133.25,
+      "next_target_pct": 8.24,
+      "last_signal_time": "15:35",
+      "bars_since_signal": 4,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:25",
-          "price": 120.18
+          "time": "09:35",
+          "price": 121.2
+        },
+        {
+          "kind": "Sell",
+          "time": "12:25",
+          "price": 124.69
+        },
+        {
+          "kind": "Buy",
+          "time": "12:50",
+          "price": 126.35
+        },
+        {
+          "kind": "Sell",
+          "time": "15:35",
+          "price": 125.28
         }
       ],
       "active": true
     },
     {
       "ticker": "ARM",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 157.22,
-      "open_high": 153.84,
-      "open_low": 151.02,
-      "open_range": 2.82,
-      "vwap": 155.03,
-      "ema200": 155.77,
-      "above_ema200": true,
-      "entry_price": 155.49,
-      "change_pct": 1.11,
-      "day_change_pct": 2.87,
-      "volume": 3320496,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 151.86,
+      "open_high": 159.59,
+      "open_low": 155.67,
+      "open_range": 3.92,
+      "vwap": 156.67,
+      "ema200": 156.08,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.81,
+      "volume": 3687481,
       "targets": [
-        159.48,
-        165.12,
-        170.76,
-        176.4,
-        182.04
+        167.43,
+        175.27,
+        183.11,
+        190.95,
+        198.79
       ],
       "targets_hit": 0,
-      "next_target": 159.48,
-      "next_target_pct": 1.44,
-      "last_signal_time": "11:20",
-      "bars_since_signal": 55,
+      "next_target": 167.43,
+      "next_target_pct": 10.25,
+      "last_signal_time": "10:45",
+      "bars_since_signal": 62,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:50",
-          "price": 154.36
+          "time": "09:35",
+          "price": 160.0
         },
         {
           "kind": "Sell",
-          "time": "09:55",
-          "price": 151.59
-        },
-        {
-          "kind": "Buy",
-          "time": "11:20",
-          "price": 155.49
+          "time": "10:45",
+          "price": 159.42
         }
       ],
       "active": false
     },
     {
       "ticker": "AVGO",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 350.8,
-      "open_high": 337.86,
-      "open_low": 329.58,
-      "open_range": 8.29,
-      "vwap": 343.8,
-      "ema200": 333.94,
+      "price": 348.11,
+      "open_high": 362.51,
+      "open_low": 351.78,
+      "open_range": 10.73,
+      "vwap": 357.4,
+      "ema200": 345.57,
       "above_ema200": true,
-      "entry_price": 338.13,
-      "change_pct": 3.75,
-      "day_change_pct": 6.25,
-      "volume": 43657781,
+      "entry_price": 363.25,
+      "change_pct": -4.17,
+      "day_change_pct": -1.4,
+      "volume": 26495061,
       "targets": [
-        354.43,
-        371.01,
-        387.58,
-        404.15,
-        420.72
+        383.96,
+        405.41,
+        426.86,
+        448.31,
+        469.76
       ],
       "targets_hit": 0,
-      "next_target": 354.43,
-      "next_target_pct": 1.04,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
+      "next_target": 383.96,
+      "next_target_pct": 10.3,
+      "last_signal_time": "11:00",
+      "bars_since_signal": 59,
       "signals": [
         {
           "kind": "Buy",
+          "time": "09:35",
+          "price": 365.8
+        },
+        {
+          "kind": "Sell",
           "time": "10:30",
-          "price": 338.13
+          "price": 361.57
+        },
+        {
+          "kind": "Buy",
+          "time": "11:00",
+          "price": 363.25
         }
       ],
-      "active": true
+      "active": false
     },
     {
       "ticker": "BA",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 159.87,
-      "open_high": 160.15,
-      "open_low": 158.93,
-      "open_range": 1.22,
-      "vwap": 160.17,
-      "ema200": 160.25,
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 151.18,
+      "open_high": 154.0,
+      "open_low": 150.06,
+      "open_range": 3.94,
+      "vwap": 152.39,
+      "ema200": 156.25,
       "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.43,
-      "volume": 5081339,
+      "entry_price": 154.07,
+      "change_pct": -1.87,
+      "day_change_pct": -1.71,
+      "volume": 16769041,
       "targets": [
-        162.59,
-        165.03,
-        167.47,
-        169.91,
-        172.35
+        161.88,
+        169.76,
+        177.64,
+        185.52,
+        193.4
       ],
       "targets_hit": 0,
-      "next_target": 162.59,
-      "next_target_pct": 1.7,
-      "last_signal_time": "12:00",
-      "bars_since_signal": 47,
+      "next_target": 161.88,
+      "next_target_pct": 7.08,
+      "last_signal_time": "13:15",
+      "bars_since_signal": 32,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:55",
-          "price": 160.39
-        },
-        {
-          "kind": "Sell",
-          "time": "11:05",
-          "price": 160.28
-        },
-        {
-          "kind": "Buy",
-          "time": "11:30",
-          "price": 160.93
-        },
-        {
-          "kind": "Sell",
-          "time": "11:45",
-          "price": 160.48
-        },
-        {
-          "kind": "Buy",
-          "time": "11:50",
-          "price": 160.82
-        },
-        {
-          "kind": "Sell",
-          "time": "12:00",
-          "price": 160.52
+          "time": "13:15",
+          "price": 154.07
         }
       ],
       "active": false
     },
     {
       "ticker": "BAC",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 45.33,
-      "open_high": 45.43,
-      "open_low": 45.03,
-      "open_range": 0.4,
-      "vwap": 45.53,
-      "ema200": 45.81,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.54,
-      "volume": 36682862,
-      "targets": [
-        46.22,
-        47.02,
-        47.82,
-        48.62,
-        49.42
-      ],
-      "targets_hit": 0,
-      "next_target": 46.22,
-      "next_target_pct": 1.99,
-      "last_signal_time": "14:20",
-      "bars_since_signal": 19,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:00",
-          "price": 45.43
-        },
-        {
-          "kind": "Sell",
-          "time": "14:20",
-          "price": 45.56
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "C",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 107.69,
-      "open_high": 108.85,
-      "open_low": 107.56,
-      "open_range": 1.29,
-      "vwap": 108.07,
-      "ema200": 109.79,
-      "above_ema200": false,
-      "entry_price": 108.96,
-      "change_pct": -1.17,
-      "day_change_pct": -0.47,
-      "volume": 10562565,
-      "targets": [
-        111.43,
-        114.01,
-        116.59,
-        119.17,
-        121.75
-      ],
-      "targets_hit": 0,
-      "next_target": 111.43,
-      "next_target_pct": 3.47,
-      "last_signal_time": "11:30",
-      "bars_since_signal": 53,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:30",
-          "price": 108.96
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "CAT",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 529.87,
-      "open_high": 536.94,
-      "open_low": 529.41,
-      "open_range": 7.53,
-      "vwap": 532.2,
-      "ema200": 540.5,
+      "price": 44.26,
+      "open_high": 45.6,
+      "open_low": 45.42,
+      "open_range": 0.17,
+      "vwap": 44.71,
+      "ema200": 45.15,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -0.6,
-      "volume": 2465385,
+      "day_change_pct": -2.78,
+      "volume": 46115108,
       "targets": [
-        551.99,
-        567.04,
-        582.09,
-        597.14,
-        612.19
+        45.94,
+        46.28,
+        46.62,
+        46.96,
+        47.3
       ],
       "targets_hit": 0,
-      "next_target": 551.99,
-      "next_target_pct": 4.17,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": false
-    },
-    {
-      "ticker": "CIFR",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 6.62,
-      "open_high": 7.81,
-      "open_low": 7.48,
-      "open_range": 0.33,
-      "vwap": 6.95,
-      "ema200": 7.01,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -14.41,
-      "volume": 55008549,
-      "targets": [
-        8.47,
-        9.13,
-        9.79,
-        10.45,
-        11.11
-      ],
-      "targets_hit": 0,
-      "next_target": 8.47,
-      "next_target_pct": 27.94,
+      "next_target": 45.94,
+      "next_target_pct": 3.8,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
       "active": true
     },
     {
-      "ticker": "COIN",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 97.52,
-      "open_high": 100.0,
-      "open_low": 98.88,
-      "open_range": 1.12,
-      "vwap": 98.54,
-      "ema200": 99.81,
+      "ticker": "BMY",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 54.87,
+      "open_high": 55.58,
+      "open_low": 53.9,
+      "open_range": 1.67,
+      "vwap": 54.68,
+      "ema200": 57.73,
       "above_ema200": false,
-      "entry_price": 100.22,
-      "change_pct": -2.7,
-      "day_change_pct": -2.04,
-      "volume": 5307691,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.04,
+      "volume": 41887002,
       "targets": [
-        102.24,
-        104.48,
-        106.72,
-        108.96,
-        111.2
+        58.92,
+        62.27,
+        65.62,
+        68.97,
+        72.32
       ],
       "targets_hit": 0,
-      "next_target": 102.24,
-      "next_target_pct": 4.84,
-      "last_signal_time": "10:50",
-      "bars_since_signal": 61,
+      "next_target": 58.92,
+      "next_target_pct": 7.4,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": true
+    },
+    {
+      "ticker": "C",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 106.29,
+      "open_high": 108.25,
+      "open_low": 107.49,
+      "open_range": 0.76,
+      "vwap": 107.19,
+      "ema200": 108.35,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.71,
+      "volume": 9259848,
+      "targets": [
+        109.76,
+        111.27,
+        112.78,
+        114.29,
+        115.81
+      ],
+      "targets_hit": 0,
+      "next_target": 109.76,
+      "next_target_pct": 3.26,
+      "last_signal_time": "11:00",
+      "bars_since_signal": 59,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:50",
-          "price": 100.22
+          "time": "09:45",
+          "price": 108.61
+        },
+        {
+          "kind": "Sell",
+          "time": "11:00",
+          "price": 108.08
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "CAT",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 532.17,
+      "open_high": 537.32,
+      "open_low": 530.35,
+      "open_range": 6.97,
+      "vwap": 536.28,
+      "ema200": 538.44,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": 0.26,
+      "volume": 6207766,
+      "targets": [
+        551.26,
+        565.2,
+        579.14,
+        593.08,
+        607.02
+      ],
+      "targets_hit": 0,
+      "next_target": 551.26,
+      "next_target_pct": 3.59,
+      "last_signal_time": "11:30",
+      "bars_since_signal": 53,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "10:00",
+          "price": 539.12
+        },
+        {
+          "kind": "Sell",
+          "time": "11:30",
+          "price": 538.32
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "CDE",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 12.41,
+      "open_high": 12.52,
+      "open_low": 12.4,
+      "open_range": 0.12,
+      "vwap": 12.59,
+      "ema200": 12.71,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.88,
+      "volume": 51832121,
+      "targets": [
+        12.76,
+        13.0,
+        13.24,
+        13.48,
+        13.72
+      ],
+      "targets_hit": 1,
+      "next_target": 13.0,
+      "next_target_pct": 4.75,
+      "last_signal_time": "13:50",
+      "bars_since_signal": 25,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:40",
+          "price": 12.55
+        },
+        {
+          "kind": "Sell",
+          "time": "09:50",
+          "price": 12.48
+        },
+        {
+          "kind": "Buy",
+          "time": "10:00",
+          "price": 12.59
+        },
+        {
+          "kind": "Sell",
+          "time": "11:45",
+          "price": 12.62
+        },
+        {
+          "kind": "Buy",
+          "time": "13:40",
+          "price": 12.67
+        },
+        {
+          "kind": "Sell",
+          "time": "13:50",
+          "price": 12.6
+        }
+      ],
+      "active": true
+    },
+    {
+      "ticker": "CIFR",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 6.41,
+      "open_high": 6.76,
+      "open_low": 6.4,
+      "open_range": 0.36,
+      "vwap": 6.47,
+      "ema200": 6.7,
+      "above_ema200": false,
+      "entry_price": 6.82,
+      "change_pct": -6.02,
+      "day_change_pct": -1.61,
+      "volume": 44986307,
+      "targets": [
+        7.48,
+        8.2,
+        8.92,
+        9.64,
+        10.36
+      ],
+      "targets_hit": 0,
+      "next_target": 7.48,
+      "next_target_pct": 16.78,
+      "last_signal_time": "09:40",
+      "bars_since_signal": 75,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:40",
+          "price": 6.82
+        }
+      ],
+      "active": true
+    },
+    {
+      "ticker": "COIN",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 94.66,
+      "open_high": 99.16,
+      "open_low": 97.49,
+      "open_range": 1.67,
+      "vwap": 96.44,
+      "ema200": 97.9,
+      "above_ema200": false,
+      "entry_price": 99.21,
+      "change_pct": -4.58,
+      "day_change_pct": -2.98,
+      "volume": 5888669,
+      "targets": [
+        102.5,
+        105.84,
+        109.18,
+        112.52,
+        115.86
+      ],
+      "targets_hit": 0,
+      "next_target": 102.5,
+      "next_target_pct": 8.28,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 99.21
         }
       ],
       "active": false
     },
     {
       "ticker": "COST",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 1048.19,
-      "open_high": 1072.01,
-      "open_low": 1053.21,
-      "open_range": 18.8,
-      "vwap": 1058.5,
-      "ema200": 1068.68,
+      "price": 1036.6,
+      "open_high": 1048.5,
+      "open_low": 1031.0,
+      "open_range": 17.5,
+      "vwap": 1037.85,
+      "ema200": 1051.61,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -2.22,
-      "volume": 1651065,
+      "day_change_pct": -1.06,
+      "volume": 2090193,
       "targets": [
-        1109.61,
-        1147.22,
-        1184.82,
-        1222.43,
-        1260.03
+        1083.5,
+        1118.5,
+        1153.5,
+        1188.5,
+        1223.5
       ],
       "targets_hit": 0,
-      "next_target": 1109.61,
-      "next_target_pct": 5.86,
+      "next_target": 1083.5,
+      "next_target_pct": 4.52,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -2048,151 +1559,151 @@
     },
     {
       "ticker": "CRM",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 164.59,
-      "open_high": 167.65,
-      "open_low": 166.47,
-      "open_range": 1.18,
-      "vwap": 166.24,
-      "ema200": 169.89,
+      "price": 164.49,
+      "open_high": 166.56,
+      "open_low": 164.93,
+      "open_range": 1.63,
+      "vwap": 165.95,
+      "ema200": 167.66,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -1.46,
-      "volume": 7527500,
+      "day_change_pct": -0.91,
+      "volume": 5829293,
       "targets": [
-        170.01,
-        172.37,
-        174.73,
-        177.09,
-        179.46
+        169.82,
+        173.08,
+        176.34,
+        179.6,
+        182.86
       ],
       "targets_hit": 0,
-      "next_target": 170.01,
-      "next_target_pct": 3.29,
-      "last_signal_time": "13:00",
-      "bars_since_signal": 35,
+      "next_target": 169.82,
+      "next_target_pct": 3.24,
+      "last_signal_time": "10:55",
+      "bars_since_signal": 60,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:40",
-          "price": 167.95
+          "time": "09:35",
+          "price": 167.82
         },
         {
           "kind": "Sell",
-          "time": "13:00",
-          "price": 167.34
+          "time": "09:55",
+          "price": 166.67
+        },
+        {
+          "kind": "Buy",
+          "time": "10:15",
+          "price": 167.59
+        },
+        {
+          "kind": "Sell",
+          "time": "10:55",
+          "price": 167.14
         }
       ],
       "active": false
     },
     {
       "ticker": "CRWV",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 40.74,
-      "open_high": 44.64,
-      "open_low": 42.88,
-      "open_range": 1.76,
-      "vwap": 41.73,
-      "ema200": 43.38,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 39.56,
+      "open_high": 41.75,
+      "open_low": 39.97,
+      "open_range": 1.78,
+      "vwap": 41.44,
+      "ema200": 42.02,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -8.56,
-      "volume": 49965602,
+      "day_change_pct": -1.81,
+      "volume": 51434670,
       "targets": [
-        48.16,
-        51.68,
-        55.2,
-        58.72,
-        62.24
+        45.31,
+        48.87,
+        52.43,
+        55.99,
+        59.55
       ],
       "targets_hit": 0,
-      "next_target": 48.16,
-      "next_target_pct": 18.21,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
+      "next_target": 45.31,
+      "next_target_pct": 14.53,
+      "last_signal_time": "10:05",
+      "bars_since_signal": 70,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 43.03
+        },
+        {
+          "kind": "Sell",
+          "time": "10:05",
+          "price": 42.81
+        }
+      ],
       "active": true
     },
     {
       "ticker": "CVNA",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 77.96,
-      "open_high": 77.29,
-      "open_low": 76.08,
-      "open_range": 1.21,
-      "vwap": 78.14,
-      "ema200": 76.88,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 78.23,
+      "open_high": 79.5,
+      "open_low": 78.4,
+      "open_range": 1.1,
+      "vwap": 78.59,
+      "ema200": 77.83,
       "above_ema200": true,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 2.22,
-      "volume": 8835170,
+      "day_change_pct": -1.46,
+      "volume": 6851539,
       "targets": [
-        79.71,
-        82.13,
-        84.55,
-        86.97,
-        89.39
+        81.7,
+        83.9,
+        86.1,
+        88.3,
+        90.5
       ],
       "targets_hit": 0,
-      "next_target": 79.71,
-      "next_target_pct": 2.24,
-      "last_signal_time": "14:45",
-      "bars_since_signal": 14,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:40",
-          "price": 77.49
-        },
-        {
-          "kind": "Sell",
-          "time": "09:45",
-          "price": 76.74
-        },
-        {
-          "kind": "Buy",
-          "time": "10:00",
-          "price": 77.54
-        },
-        {
-          "kind": "Sell",
-          "time": "14:45",
-          "price": 78.31
-        }
-      ],
+      "next_target": 81.7,
+      "next_target_pct": 4.44,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "CVS",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 80.18,
-      "open_high": 81.89,
-      "open_low": 81.36,
-      "open_range": 0.53,
-      "vwap": 80.83,
-      "ema200": 81.99,
+      "price": 79.69,
+      "open_high": 81.1,
+      "open_low": 80.5,
+      "open_range": 0.6,
+      "vwap": 80.01,
+      "ema200": 80.9,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -2.09,
-      "volume": 8058738,
+      "day_change_pct": -1.01,
+      "volume": 8333635,
       "targets": [
-        82.95,
-        84.01,
-        85.07,
-        86.13,
-        87.19
+        82.31,
+        83.52,
+        84.73,
+        85.94,
+        87.14
       ],
       "targets_hit": 0,
-      "next_target": 82.95,
-      "next_target_pct": 3.45,
+      "next_target": 82.31,
+      "next_target_pct": 3.29,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -2200,29 +1711,29 @@
     },
     {
       "ticker": "CVX",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 198.42,
-      "open_high": 202.15,
-      "open_low": 199.37,
-      "open_range": 2.78,
-      "vwap": 199.42,
-      "ema200": 205.01,
+      "price": 196.87,
+      "open_high": 200.08,
+      "open_low": 198.75,
+      "open_range": 1.33,
+      "vwap": 197.67,
+      "ema200": 200.9,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -1.43,
-      "volume": 7135483,
+      "day_change_pct": -0.95,
+      "volume": 5437600,
       "targets": [
-        207.72,
-        213.28,
-        218.85,
-        224.41,
-        229.98
+        202.74,
+        205.4,
+        208.06,
+        210.72,
+        213.38
       ],
       "targets_hit": 0,
-      "next_target": 207.72,
-      "next_target_pct": 4.69,
+      "next_target": 202.74,
+      "next_target_pct": 2.98,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -2230,147 +1741,119 @@
     },
     {
       "ticker": "DAL",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 85.58,
-      "open_high": 84.2,
-      "open_low": 83.06,
-      "open_range": 1.14,
-      "vwap": 85.73,
-      "ema200": 83.63,
-      "above_ema200": true,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 81.71,
+      "open_high": 85.48,
+      "open_low": 84.68,
+      "open_range": 0.8,
+      "vwap": 82.7,
+      "ema200": 83.06,
+      "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 2.49,
-      "volume": 8061843,
+      "day_change_pct": -3.99,
+      "volume": 5124214,
       "targets": [
-        86.48,
-        88.76,
-        91.04,
-        93.32,
-        95.6
+        87.07,
+        88.66,
+        90.25,
+        91.84,
+        93.43
       ],
-      "targets_hit": 1,
-      "next_target": 88.76,
-      "next_target_pct": 3.72,
-      "last_signal_time": "14:30",
-      "bars_since_signal": 17,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:35",
-          "price": 84.31
-        },
-        {
-          "kind": "Sell",
-          "time": "14:30",
-          "price": 85.75
-        }
-      ],
+      "targets_hit": 0,
+      "next_target": 87.07,
+      "next_target_pct": 6.56,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "DIA",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 490.14,
-      "open_high": 492.93,
-      "open_low": 490.7,
-      "open_range": 2.23,
-      "vwap": 492.06,
-      "ema200": 496.15,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 485.36,
+      "open_high": 491.91,
+      "open_low": 489.47,
+      "open_range": 2.44,
+      "vwap": 488.11,
+      "ema200": 491.81,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -0.14,
-      "volume": 3282597,
+      "day_change_pct": -1.32,
+      "volume": 2588300,
       "targets": [
-        497.39,
-        501.85,
-        506.31,
-        510.77,
-        515.23
+        496.79,
+        501.66,
+        506.54,
+        511.42,
+        516.29
       ],
       "targets_hit": 0,
-      "next_target": 497.39,
-      "next_target_pct": 1.48,
-      "last_signal_time": "14:00",
-      "bars_since_signal": 23,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 493.7
-        },
-        {
-          "kind": "Sell",
-          "time": "14:00",
-          "price": 492.61
-        }
-      ],
+      "next_target": 496.79,
+      "next_target_pct": 2.35,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "DIS",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 131.7,
-      "open_high": 133.34,
-      "open_low": 132.51,
-      "open_range": 0.83,
-      "vwap": 132.64,
-      "ema200": 132.7,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 132.2,
+      "open_high": 132.97,
+      "open_low": 132.13,
+      "open_range": 0.84,
+      "vwap": 132.43,
+      "ema200": 132.59,
       "above_ema200": false,
-      "entry_price": 133.69,
-      "change_pct": -1.49,
-      "day_change_pct": -0.61,
-      "volume": 6229926,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.2,
+      "volume": 9936318,
       "targets": [
-        135.0,
-        136.66,
-        138.32,
-        139.98,
-        141.64
+        134.65,
+        136.34,
+        138.02,
+        139.7,
+        141.39
       ],
       "targets_hit": 0,
-      "next_target": 135.0,
-      "next_target_pct": 2.51,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 133.69
-        }
-      ],
+      "next_target": 134.65,
+      "next_target_pct": 1.86,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "DKNG",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 16.55,
-      "open_high": 16.89,
-      "open_low": 16.69,
-      "open_range": 0.2,
-      "vwap": 16.62,
-      "ema200": 16.93,
+      "price": 16.06,
+      "open_high": 16.74,
+      "open_low": 16.18,
+      "open_range": 0.56,
+      "vwap": 16.14,
+      "ema200": 16.49,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -0.93,
-      "volume": 6791564,
+      "day_change_pct": -3.86,
+      "volume": 18126214,
       "targets": [
-        17.29,
-        17.69,
-        18.09,
-        18.49,
-        18.89
+        17.86,
+        18.98,
+        20.1,
+        21.22,
+        22.34
       ],
       "targets_hit": 0,
-      "next_target": 17.29,
-      "next_target_pct": 4.5,
+      "next_target": 17.86,
+      "next_target_pct": 11.24,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -2378,1467 +1861,1272 @@
     },
     {
       "ticker": "F",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 11.67,
-      "open_high": 11.72,
-      "open_low": 11.49,
-      "open_range": 0.23,
-      "vwap": 11.77,
-      "ema200": 11.69,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 11.59,
+      "open_high": 11.92,
+      "open_low": 11.63,
+      "open_range": 0.29,
+      "vwap": 11.63,
+      "ema200": 11.65,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 1.26,
-      "volume": 44866332,
+      "day_change_pct": -2.81,
+      "volume": 44073138,
       "targets": [
-        12.17,
-        12.62,
-        13.07,
-        13.52,
-        13.97
+        12.5,
+        13.08,
+        13.66,
+        14.24,
+        14.82
       ],
       "targets_hit": 0,
-      "next_target": 12.17,
-      "next_target_pct": 4.24,
-      "last_signal_time": "14:50",
-      "bars_since_signal": 13,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:35",
-          "price": 11.76
-        },
-        {
-          "kind": "Sell",
-          "time": "11:00",
-          "price": 11.7
-        },
-        {
-          "kind": "Buy",
-          "time": "11:25",
-          "price": 11.78
-        },
-        {
-          "kind": "Sell",
-          "time": "14:50",
-          "price": 11.76
-        }
-      ],
+      "next_target": 12.5,
+      "next_target_pct": 7.9,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": true
     },
     {
       "ticker": "GE",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 346.21,
-      "open_high": 342.59,
-      "open_low": 340.01,
-      "open_range": 2.58,
-      "vwap": 346.03,
-      "ema200": 342.41,
-      "above_ema200": true,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 1.53,
-      "volume": 3484579,
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 338.51,
+      "open_high": 342.04,
+      "open_low": 337.1,
+      "open_range": 4.94,
+      "vwap": 340.17,
+      "ema200": 341.23,
+      "above_ema200": false,
+      "entry_price": 342.94,
+      "change_pct": -1.29,
+      "day_change_pct": -0.44,
+      "volume": 4228403,
       "targets": [
-        347.76,
-        352.93,
-        358.1,
-        363.27,
-        368.44
+        351.93,
+        361.81,
+        371.7,
+        381.58,
+        391.47
       ],
-      "targets_hit": 1,
-      "next_target": 352.93,
-      "next_target_pct": 1.94,
-      "last_signal_time": "14:45",
-      "bars_since_signal": 14,
+      "targets_hit": 0,
+      "next_target": 351.93,
+      "next_target_pct": 3.96,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
       "signals": [
         {
           "kind": "Buy",
           "time": "09:35",
-          "price": 344.1
-        },
-        {
-          "kind": "Sell",
-          "time": "14:05",
-          "price": 346.31
-        },
-        {
-          "kind": "Buy",
-          "time": "14:10",
-          "price": 346.87
-        },
-        {
-          "kind": "Sell",
-          "time": "14:20",
-          "price": 346.29
-        },
-        {
-          "kind": "Buy",
-          "time": "14:30",
-          "price": 346.65
-        },
-        {
-          "kind": "Sell",
-          "time": "14:45",
-          "price": 345.0
+          "price": 342.94
         }
       ],
       "active": false
     },
     {
       "ticker": "GM",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 84.14,
-      "open_high": 83.18,
-      "open_low": 81.58,
-      "open_range": 1.6,
-      "vwap": 84.56,
-      "ema200": 83.73,
-      "above_ema200": true,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 83.14,
+      "open_high": 85.97,
+      "open_low": 83.6,
+      "open_range": 2.37,
+      "vwap": 83.03,
+      "ema200": 83.21,
+      "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 2.46,
-      "volume": 4506208,
+      "day_change_pct": -1.48,
+      "volume": 7343016,
       "targets": [
-        86.38,
-        89.57,
-        92.77,
-        95.96,
-        99.16
+        90.71,
+        95.45,
+        100.19,
+        104.93,
+        109.67
       ],
       "targets_hit": 0,
-      "next_target": 86.38,
-      "next_target_pct": 2.66,
-      "last_signal_time": "15:00",
-      "bars_since_signal": 11,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:35",
-          "price": 84.0
-        },
-        {
-          "kind": "Sell",
-          "time": "09:45",
-          "price": 83.23
-        },
-        {
-          "kind": "Buy",
-          "time": "10:20",
-          "price": 83.96
-        },
-        {
-          "kind": "Sell",
-          "time": "14:50",
-          "price": 84.62
-        },
-        {
-          "kind": "Buy",
-          "time": "14:55",
-          "price": 84.81
-        },
-        {
-          "kind": "Sell",
-          "time": "15:00",
-          "price": 84.61
-        }
-      ],
+      "next_target": 90.71,
+      "next_target_pct": 9.11,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "GME",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 20.8,
-      "open_high": 22.53,
-      "open_low": 21.62,
-      "open_range": 0.91,
-      "vwap": 21.54,
-      "ema200": 23.38,
+      "price": 20.17,
+      "open_high": 20.92,
+      "open_low": 20.54,
+      "open_range": 0.38,
+      "vwap": 20.37,
+      "ema200": 21.79,
       "above_ema200": false,
-      "entry_price": 22.68,
-      "change_pct": -8.29,
-      "day_change_pct": -4.01,
-      "volume": 59944497,
+      "entry_price": 20.93,
+      "change_pct": -3.68,
+      "day_change_pct": -2.63,
+      "volume": 22590335,
       "targets": [
-        24.35,
-        26.17,
-        27.99,
-        29.81,
-        31.63
+        21.69,
+        22.46,
+        23.23,
+        23.99,
+        24.76
       ],
       "targets_hit": 0,
-      "next_target": 24.35,
-      "next_target_pct": 17.07,
-      "last_signal_time": "10:05",
-      "bars_since_signal": 70,
+      "next_target": 21.69,
+      "next_target_pct": 7.56,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:05",
-          "price": 22.68
+          "time": "09:55",
+          "price": 20.93
         }
       ],
       "active": false
     },
     {
       "ticker": "GOOGL",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 268.78,
-      "open_high": 269.4,
-      "open_low": 265.92,
-      "open_range": 3.48,
-      "vwap": 267.09,
-      "ema200": 272.56,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 266.6,
+      "open_high": 272.39,
+      "open_low": 269.18,
+      "open_range": 3.21,
+      "vwap": 270.4,
+      "ema200": 271.04,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 1.04,
-      "volume": 32661694,
+      "day_change_pct": -1.2,
+      "volume": 26601458,
       "targets": [
-        276.35,
-        283.31,
-        290.26,
-        297.21,
-        304.17
+        278.81,
+        285.23,
+        291.65,
+        298.07,
+        304.49
       ],
       "targets_hit": 0,
-      "next_target": 276.35,
-      "next_target_pct": 2.82,
+      "next_target": 278.81,
+      "next_target_pct": 4.58,
+      "last_signal_time": "10:30",
+      "bars_since_signal": 65,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 274.39
+        },
+        {
+          "kind": "Sell",
+          "time": "10:30",
+          "price": 272.39
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "GRAB",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 2.81,
+      "open_high": 2.88,
+      "open_low": 2.81,
+      "open_range": 0.07,
+      "vwap": 2.83,
+      "ema200": 2.8,
+      "above_ema200": true,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.18,
+      "volume": 56087392,
+      "targets": [
+        3.02,
+        3.16,
+        3.3,
+        3.44,
+        3.58
+      ],
+      "targets_hit": 0,
+      "next_target": 3.02,
+      "next_target_pct": 7.66,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": true
+    },
+    {
+      "ticker": "GS",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 778.27,
+      "open_high": 798.23,
+      "open_low": 793.13,
+      "open_range": 5.1,
+      "vwap": 786.74,
+      "ema200": 793.3,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.1,
+      "volume": 1393443,
+      "targets": [
+        808.43,
+        818.63,
+        828.83,
+        839.04,
+        849.24
+      ],
+      "targets_hit": 0,
+      "next_target": 808.43,
+      "next_target_pct": 3.88,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
       "active": false
     },
     {
-      "ticker": "GRAB",
-      "session_date": "2026-12-11",
+      "ticker": "HBAN",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 2.79,
-      "open_high": 2.77,
-      "open_low": 2.71,
-      "open_range": 0.06,
-      "vwap": 2.79,
-      "ema200": 2.77,
-      "above_ema200": true,
+      "price": 12.8,
+      "open_high": 13.08,
+      "open_low": 12.8,
+      "open_range": 0.28,
+      "vwap": 12.95,
+      "ema200": 13.15,
+      "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 1.71,
-      "volume": 48417377,
+      "day_change_pct": -1.01,
+      "volume": 54836952,
       "targets": [
-        2.88,
-        2.99,
-        3.1,
-        3.21,
-        3.32
+        13.63,
+        14.19,
+        14.75,
+        15.3,
+        15.86
       ],
       "targets_hit": 0,
-      "next_target": 2.88,
-      "next_target_pct": 3.41,
-      "last_signal_time": "14:10",
-      "bars_since_signal": 21,
+      "next_target": 13.63,
+      "next_target_pct": 6.52,
+      "last_signal_time": "10:25",
+      "bars_since_signal": 66,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:35",
-          "price": 2.79
-        },
-        {
-          "kind": "Sell",
           "time": "09:45",
-          "price": 2.77
-        },
-        {
-          "kind": "Buy",
-          "time": "10:45",
-          "price": 2.8
+          "price": 13.11
         },
         {
           "kind": "Sell",
-          "time": "14:10",
-          "price": 2.79
+          "time": "10:25",
+          "price": 13.07
         }
       ],
       "active": true
     },
     {
-      "ticker": "GS",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 792.35,
-      "open_high": 791.53,
-      "open_low": 785.79,
-      "open_range": 5.74,
-      "vwap": 797.97,
-      "ema200": 801.48,
+      "ticker": "HL",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 11.67,
+      "open_high": 11.99,
+      "open_low": 11.82,
+      "open_range": 0.18,
+      "vwap": 11.87,
+      "ema200": 12.16,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 0.55,
-      "volume": 1925946,
+      "day_change_pct": -2.71,
+      "volume": 55010725,
       "targets": [
-        803.01,
-        814.49,
-        825.97,
-        837.45,
-        848.93
-      ],
-      "targets_hit": 1,
-      "next_target": 814.49,
-      "next_target_pct": 2.79,
-      "last_signal_time": "14:20",
-      "bars_since_signal": 19,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:40",
-          "price": 791.82
-        },
-        {
-          "kind": "Sell",
-          "time": "14:20",
-          "price": 799.08
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "HBAN",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 12.62,
-      "open_high": 13.25,
-      "open_low": 12.98,
-      "open_range": 0.27,
-      "vwap": 12.97,
-      "ema200": 13.4,
-      "above_ema200": false,
-      "entry_price": 13.26,
-      "change_pct": -4.83,
-      "day_change_pct": -3.15,
-      "volume": 108839678,
-      "targets": [
-        13.78,
-        14.31,
-        14.84,
-        15.37,
-        15.9
+        12.35,
+        12.7,
+        13.05,
+        13.4,
+        13.75
       ],
       "targets_hit": 0,
-      "next_target": 13.78,
-      "next_target_pct": 9.19,
-      "last_signal_time": "10:35",
-      "bars_since_signal": 64,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:35",
-          "price": 13.26
-        }
-      ],
+      "next_target": 12.35,
+      "next_target_pct": 5.78,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": true
     },
     {
       "ticker": "HOOD",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 67.11,
-      "open_high": 68.37,
-      "open_low": 67.22,
-      "open_range": 1.15,
-      "vwap": 67.52,
-      "ema200": 68.88,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 66.92,
+      "open_high": 67.67,
+      "open_low": 66.98,
+      "open_range": 0.69,
+      "vwap": 67.54,
+      "ema200": 68.22,
       "above_ema200": false,
-      "entry_price": 68.43,
-      "change_pct": -1.93,
-      "day_change_pct": -0.86,
-      "volume": 14338199,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.29,
+      "volume": 12222627,
       "targets": [
-        70.67,
-        72.97,
-        75.27,
-        77.57,
-        79.87
+        69.06,
+        70.45,
+        71.84,
+        73.23,
+        74.62
       ],
       "targets_hit": 0,
-      "next_target": 70.67,
-      "next_target_pct": 5.3,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
+      "next_target": 69.06,
+      "next_target_pct": 3.2,
+      "last_signal_time": "09:50",
+      "bars_since_signal": 73,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:30",
-          "price": 68.43
+          "time": "09:35",
+          "price": 67.88
+        },
+        {
+          "kind": "Sell",
+          "time": "09:50",
+          "price": 67.42
         }
       ],
       "active": false
     },
     {
       "ticker": "INTC",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 54.63,
-      "open_high": 53.84,
-      "open_low": 53.25,
-      "open_range": 0.59,
-      "vwap": 54.33,
-      "ema200": 54.76,
+      "price": 51.83,
+      "open_high": 54.73,
+      "open_low": 53.9,
+      "open_range": 0.83,
+      "vwap": 53.37,
+      "ema200": 53.92,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 1.79,
-      "volume": 66026337,
+      "day_change_pct": -4.63,
+      "volume": 77036385,
       "targets": [
-        55.02,
-        56.2,
-        57.38,
-        58.56,
-        59.74
+        56.39,
+        58.05,
+        59.71,
+        61.37,
+        63.03
       ],
-      "targets_hit": 1,
-      "next_target": 56.2,
-      "next_target_pct": 2.87,
-      "last_signal_time": "15:50",
-      "bars_since_signal": 1,
+      "targets_hit": 0,
+      "next_target": 56.39,
+      "next_target_pct": 8.81,
+      "last_signal_time": "09:50",
+      "bars_since_signal": 73,
       "signals": [
         {
           "kind": "Buy",
           "time": "09:45",
-          "price": 53.94
+          "price": 55.21
         },
         {
           "kind": "Sell",
-          "time": "15:20",
-          "price": 54.26
-        },
-        {
-          "kind": "Buy",
-          "time": "15:35",
-          "price": 54.47
-        },
-        {
-          "kind": "Sell",
-          "time": "15:50",
-          "price": 54.29
+          "time": "09:50",
+          "price": 54.58
         }
       ],
       "active": true
     },
     {
       "ticker": "IREN",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 12.06,
-      "open_high": 14.03,
-      "open_low": 13.51,
-      "open_range": 0.52,
-      "vwap": 12.62,
-      "ema200": 13.03,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 11.54,
+      "open_high": 12.42,
+      "open_low": 11.82,
+      "open_range": 0.6,
+      "vwap": 11.75,
+      "ema200": 12.26,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -13.65,
-      "volume": 79948504,
+      "day_change_pct": -3.95,
+      "volume": 81263016,
       "targets": [
-        15.07,
-        16.1,
-        17.14,
-        18.18,
-        19.21
+        13.62,
+        14.82,
+        16.02,
+        17.22,
+        18.42
       ],
       "targets_hit": 0,
-      "next_target": 15.07,
-      "next_target_pct": 24.98,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
+      "next_target": 13.62,
+      "next_target_pct": 18.02,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 12.43
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 12.27
+        }
+      ],
       "active": true
     },
     {
       "ticker": "IWM",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 263.2,
-      "open_high": 264.65,
-      "open_low": 263.82,
-      "open_range": 0.83,
-      "vwap": 264.61,
-      "ema200": 266.41,
+      "price": 260.9,
+      "open_high": 265.28,
+      "open_low": 264.27,
+      "open_range": 1.01,
+      "vwap": 262.79,
+      "ema200": 264.36,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -0.25,
-      "volume": 26727380,
+      "day_change_pct": -1.57,
+      "volume": 28232399,
       "targets": [
-        266.32,
-        267.99,
-        269.66,
-        271.33,
-        273.0
+        267.3,
+        269.32,
+        271.34,
+        273.36,
+        275.38
       ],
-      "targets_hit": 1,
-      "next_target": 267.99,
-      "next_target_pct": 1.82,
-      "last_signal_time": "13:50",
-      "bars_since_signal": 25,
+      "targets_hit": 0,
+      "next_target": 267.3,
+      "next_target_pct": 2.45,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:30",
-          "price": 264.99
+          "time": "09:40",
+          "price": 265.72
         },
         {
           "kind": "Sell",
-          "time": "13:50",
-          "price": 264.85
+          "time": "09:55",
+          "price": 264.79
         }
       ],
       "active": false
     },
     {
       "ticker": "JNJ",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 258.49,
-      "open_high": 258.19,
-      "open_low": 257.04,
-      "open_range": 1.15,
-      "vwap": 259.96,
-      "ema200": 261.54,
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 259.55,
+      "open_high": 256.6,
+      "open_low": 254.28,
+      "open_range": 2.32,
+      "vwap": 259.3,
+      "ema200": 260.62,
       "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.35,
-      "volume": 4224236,
+      "entry_price": 257.94,
+      "change_pct": 0.62,
+      "day_change_pct": 1.36,
+      "volume": 6639551,
       "targets": [
-        260.49,
-        262.8,
-        265.1,
-        267.4,
-        269.71
+        261.24,
+        265.88,
+        270.52,
+        275.16,
+        279.8
       ],
       "targets_hit": 1,
-      "next_target": 262.8,
-      "next_target_pct": 1.67,
-      "last_signal_time": "14:00",
-      "bars_since_signal": 23,
+      "next_target": 265.88,
+      "next_target_pct": 2.44,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:35",
-          "price": 258.57
-        },
-        {
-          "kind": "Sell",
-          "time": "14:00",
-          "price": 260.14
+          "time": "09:55",
+          "price": 257.94
         }
       ],
       "active": false
     },
     {
       "ticker": "JPM",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 302.91,
-      "open_high": 304.06,
-      "open_low": 301.0,
-      "open_range": 3.06,
-      "vwap": 304.09,
-      "ema200": 306.35,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 294.08,
+      "open_high": 304.75,
+      "open_low": 301.5,
+      "open_range": 3.25,
+      "vwap": 297.0,
+      "ema200": 300.91,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 0.52,
-      "volume": 5048305,
+      "day_change_pct": -3.29,
+      "volume": 11485641,
       "targets": [
-        310.18,
-        316.3,
-        322.42,
-        328.54,
-        334.66
+        311.26,
+        317.76,
+        324.26,
+        330.77,
+        337.27
       ],
       "targets_hit": 0,
-      "next_target": 310.18,
-      "next_target_pct": 2.4,
-      "last_signal_time": "12:20",
-      "bars_since_signal": 43,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:05",
-          "price": 304.52
-        },
-        {
-          "kind": "Sell",
-          "time": "12:20",
-          "price": 304.14
-        }
-      ],
+      "next_target": 311.26,
+      "next_target_pct": 5.84,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "LCID",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 2.97,
-      "open_high": 3.12,
-      "open_low": 2.97,
-      "open_range": 0.15,
-      "vwap": 2.96,
-      "ema200": 2.82,
-      "above_ema200": true,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 2.77,
+      "open_high": 3.05,
+      "open_low": 3.0,
+      "open_range": 0.05,
+      "vwap": 2.82,
+      "ema200": 2.8,
+      "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -0.67,
-      "volume": 13030038,
+      "day_change_pct": -9.05,
+      "volume": 10380370,
       "targets": [
-        3.42,
-        3.72,
-        4.02,
-        4.32,
-        4.62
+        3.15,
+        3.25,
+        3.35,
+        3.45,
+        3.55
       ],
       "targets_hit": 0,
-      "next_target": 3.42,
-      "next_target_pct": 15.15,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
+      "next_target": 3.15,
+      "next_target_pct": 13.92,
+      "last_signal_time": "09:50",
+      "bars_since_signal": 73,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 3.07
+        },
+        {
+          "kind": "Sell",
+          "time": "09:50",
+          "price": 3.02
+        }
+      ],
       "active": false
     },
     {
       "ticker": "LLY",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 1374.24,
-      "open_high": 1373.62,
-      "open_low": 1361.0,
-      "open_range": 12.62,
-      "vwap": 1378.28,
-      "ema200": 1387.14,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.46,
-      "volume": 1743562,
-      "targets": [
-        1398.86,
-        1424.1,
-        1449.34,
-        1474.58,
-        1499.82
-      ],
-      "targets_hit": 0,
-      "next_target": 1398.86,
-      "next_target_pct": 1.79,
-      "last_signal_time": "13:10",
-      "bars_since_signal": 33,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:40",
-          "price": 1377.04
-        },
-        {
-          "kind": "Sell",
-          "time": "10:20",
-          "price": 1374.94
-        },
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 1379.35
-        },
-        {
-          "kind": "Sell",
-          "time": "13:10",
-          "price": 1379.93
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "LMT",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 610.31,
-      "open_high": 616.0,
-      "open_low": 611.88,
-      "open_range": 4.12,
-      "vwap": 613.37,
-      "ema200": 617.18,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -0.62,
-      "volume": 503917,
-      "targets": [
-        624.24,
-        632.48,
-        640.72,
-        648.96,
-        657.2
-      ],
-      "targets_hit": 0,
-      "next_target": 624.24,
-      "next_target_pct": 2.28,
-      "last_signal_time": "10:45",
-      "bars_since_signal": 62,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:35",
-          "price": 617.62
-        },
-        {
-          "kind": "Sell",
-          "time": "09:45",
-          "price": 614.78
-        },
-        {
-          "kind": "Buy",
-          "time": "10:00",
-          "price": 617.84
-        },
-        {
-          "kind": "Sell",
-          "time": "10:45",
-          "price": 616.33
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MA",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 661.34,
-      "open_high": 662.91,
-      "open_low": 656.56,
-      "open_range": 6.35,
-      "vwap": 662.89,
-      "ema200": 666.53,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.4,
-      "volume": 1510323,
-      "targets": [
-        675.61,
-        688.32,
-        701.02,
-        713.73,
-        726.43
-      ],
-      "targets_hit": 0,
-      "next_target": 675.61,
-      "next_target_pct": 2.16,
-      "last_signal_time": "12:20",
-      "bars_since_signal": 43,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:35",
-          "price": 663.72
-        },
-        {
-          "kind": "Sell",
-          "time": "12:20",
-          "price": 663.74
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MARA",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 4.65,
-      "open_high": 5.13,
-      "open_low": 4.96,
-      "open_range": 0.17,
-      "vwap": 4.75,
-      "ema200": 4.92,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -9.36,
-      "volume": 65977420,
-      "targets": [
-        5.47,
-        5.81,
-        6.15,
-        6.49,
-        6.83
-      ],
-      "targets_hit": 0,
-      "next_target": 5.47,
-      "next_target_pct": 17.63,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": false
-    },
-    {
-      "ticker": "MCD",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 283.76,
-      "open_high": 286.33,
-      "open_low": 284.93,
-      "open_range": 1.4,
-      "vwap": 285.72,
-      "ema200": 284.45,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -0.54,
-      "volume": 2577053,
-      "targets": [
-        289.13,
-        291.93,
-        294.73,
-        297.53,
-        300.33
-      ],
-      "targets_hit": 0,
-      "next_target": 289.13,
-      "next_target_pct": 1.89,
-      "last_signal_time": "13:50",
-      "bars_since_signal": 25,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:55",
-          "price": 287.14
-        },
-        {
-          "kind": "Sell",
-          "time": "10:05",
-          "price": 286.03
-        },
-        {
-          "kind": "Buy",
-          "time": "10:55",
-          "price": 287.12
-        },
-        {
-          "kind": "Sell",
-          "time": "11:35",
-          "price": 286.27
-        },
-        {
-          "kind": "Buy",
-          "time": "11:45",
-          "price": 286.58
-        },
-        {
-          "kind": "Sell",
-          "time": "13:50",
-          "price": 286.17
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "META",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 687.48,
-      "open_high": 677.44,
-      "open_low": 666.36,
-      "open_range": 11.08,
-      "vwap": 680.58,
-      "ema200": 667.79,
-      "above_ema200": true,
-      "entry_price": 678.11,
-      "change_pct": 1.38,
-      "day_change_pct": 3.05,
-      "volume": 31765572,
-      "targets": [
-        699.6,
-        721.76,
-        743.92,
-        766.08,
-        788.24
-      ],
-      "targets_hit": 0,
-      "next_target": 699.6,
-      "next_target_pct": 1.76,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 678.11
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MRNA",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 235.25,
-      "open_high": 240.5,
-      "open_low": 238.4,
-      "open_range": 2.1,
-      "vwap": 238.97,
-      "ema200": 242.71,
+      "price": 1362.92,
+      "open_high": 1374.89,
+      "open_low": 1360.48,
+      "open_range": 14.41,
+      "vwap": 1365.15,
+      "ema200": 1375.56,
       "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -1.96,
-      "volume": 3867258,
+      "entry_price": 1377.19,
+      "change_pct": -1.04,
+      "day_change_pct": -0.44,
+      "volume": 3683823,
       "targets": [
-        244.7,
-        248.9,
-        253.1,
-        257.3,
-        261.5
-      ],
-      "targets_hit": 1,
-      "next_target": 248.9,
-      "next_target_pct": 5.8,
-      "last_signal_time": "14:20",
-      "bars_since_signal": 19,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:25",
-          "price": 241.6
-        },
-        {
-          "kind": "Sell",
-          "time": "14:20",
-          "price": 239.73
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MRVL",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 148.98,
-      "open_high": 145.61,
-      "open_low": 142.59,
-      "open_range": 3.02,
-      "vwap": 147.31,
-      "ema200": 148.32,
-      "above_ema200": true,
-      "entry_price": 148.16,
-      "change_pct": 0.55,
-      "day_change_pct": 2.77,
-      "volume": 15205512,
-      "targets": [
-        151.65,
-        157.7,
-        163.74,
-        169.78,
-        175.82
+        1403.71,
+        1432.53,
+        1461.35,
+        1490.17,
+        1518.99
       ],
       "targets_hit": 0,
-      "next_target": 151.65,
-      "next_target_pct": 1.8,
-      "last_signal_time": "15:30",
-      "bars_since_signal": 5,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:45",
-          "price": 145.72
-        },
-        {
-          "kind": "Sell",
-          "time": "15:10",
-          "price": 146.85
-        },
-        {
-          "kind": "Buy",
-          "time": "15:30",
-          "price": 148.16
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MS",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 162.19,
-      "open_high": 161.89,
-      "open_low": 160.66,
-      "open_range": 1.23,
-      "vwap": 162.79,
-      "ema200": 164.37,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.43,
-      "volume": 5628360,
-      "targets": [
-        164.35,
-        166.81,
-        169.27,
-        171.73,
-        174.19
-      ],
-      "targets_hit": 0,
-      "next_target": 164.35,
-      "next_target_pct": 1.33,
-      "last_signal_time": "15:00",
-      "bars_since_signal": 11,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:05",
-          "price": 162.4
-        },
-        {
-          "kind": "Sell",
-          "time": "15:00",
-          "price": 162.63
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MSFT",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 439.78,
-      "open_high": 440.51,
-      "open_low": 435.7,
-      "open_range": 4.81,
-      "vwap": 440.43,
-      "ema200": 446.61,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.78,
-      "volume": 13145857,
-      "targets": [
-        450.13,
-        459.75,
-        469.36,
-        478.98,
-        488.6
-      ],
-      "targets_hit": 0,
-      "next_target": 450.13,
-      "next_target_pct": 2.35,
-      "last_signal_time": "15:50",
-      "bars_since_signal": 1,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:45",
-          "price": 441.11
-        },
-        {
-          "kind": "Sell",
-          "time": "14:20",
-          "price": 440.32
-        },
-        {
-          "kind": "Buy",
-          "time": "15:00",
-          "price": 440.97
-        },
-        {
-          "kind": "Sell",
-          "time": "15:50",
-          "price": 439.99
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "MSTR",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 60.17,
-      "open_high": 64.0,
-      "open_low": 62.47,
-      "open_range": 1.53,
-      "vwap": 61.4,
-      "ema200": 63.26,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -5.21,
-      "volume": 24801950,
-      "targets": [
-        67.06,
-        70.12,
-        73.18,
-        76.24,
-        79.3
-      ],
-      "targets_hit": 0,
-      "next_target": 67.06,
-      "next_target_pct": 11.45,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": false
-    },
-    {
-      "ticker": "MU",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 756.48,
-      "open_high": 744.0,
-      "open_low": 722.41,
-      "open_range": 21.59,
-      "vwap": 748.33,
-      "ema200": 737.93,
-      "above_ema200": true,
-      "entry_price": 750.34,
-      "change_pct": 0.82,
-      "day_change_pct": 3.93,
-      "volume": 56555757,
-      "targets": [
-        787.18,
-        830.36,
-        873.54,
-        916.72,
-        959.9
-      ],
-      "targets_hit": 0,
-      "next_target": 787.18,
-      "next_target_pct": 4.06,
-      "last_signal_time": "10:20",
-      "bars_since_signal": 67,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:20",
-          "price": 750.34
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "NFLX",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 61.88,
-      "open_high": 59.55,
-      "open_low": 58.81,
-      "open_range": 0.74,
-      "vwap": 61.33,
-      "ema200": 60.63,
-      "above_ema200": true,
-      "entry_price": 61.17,
-      "change_pct": 1.17,
-      "day_change_pct": 4.34,
-      "volume": 48108080,
-      "targets": [
-        61.03,
-        62.51,
-        63.99,
-        65.47,
-        66.95
-      ],
-      "targets_hit": 2,
-      "next_target": 63.99,
-      "next_target_pct": 3.41,
-      "last_signal_time": "12:25",
-      "bars_since_signal": 42,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:40",
-          "price": 60.09
-        },
-        {
-          "kind": "Sell",
-          "time": "11:45",
-          "price": 60.11
-        },
-        {
-          "kind": "Buy",
-          "time": "12:25",
-          "price": 61.17
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "NIO",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 2.64,
-      "open_high": 2.7,
-      "open_low": 2.59,
-      "open_range": 0.11,
-      "vwap": 2.63,
-      "ema200": 2.53,
-      "above_ema200": true,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 1.73,
-      "volume": 72716669,
-      "targets": [
-        2.92,
-        3.14,
-        3.36,
-        3.58,
-        3.8
-      ],
-      "targets_hit": 0,
-      "next_target": 2.92,
-      "next_target_pct": 10.39,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": true
-    },
-    {
-      "ticker": "NKE",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 34.16,
-      "open_high": 34.65,
-      "open_low": 34.24,
-      "open_range": 0.41,
-      "vwap": 34.53,
-      "ema200": 34.58,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -0.38,
-      "volume": 14541891,
-      "targets": [
-        35.47,
-        36.29,
-        37.11,
-        37.93,
-        38.75
-      ],
-      "targets_hit": 0,
-      "next_target": 35.47,
-      "next_target_pct": 3.83,
-      "last_signal_time": "13:40",
-      "bars_since_signal": 27,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:35",
-          "price": 34.7
-        },
-        {
-          "kind": "Sell",
-          "time": "10:40",
-          "price": 34.6
-        },
-        {
-          "kind": "Buy",
-          "time": "11:25",
-          "price": 34.7
-        },
-        {
-          "kind": "Sell",
-          "time": "13:40",
-          "price": 34.62
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "NOK",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 7.46,
-      "open_high": 7.56,
-      "open_low": 7.49,
-      "open_range": 0.07,
-      "vwap": 7.48,
-      "ema200": 7.61,
-      "above_ema200": false,
-      "entry_price": 7.56,
-      "change_pct": -1.36,
-      "day_change_pct": -0.8,
-      "volume": 53928779,
-      "targets": [
-        7.7,
-        7.84,
-        7.98,
-        8.12,
-        8.26
-      ],
-      "targets_hit": 0,
-      "next_target": 7.7,
-      "next_target_pct": 3.22,
-      "last_signal_time": "11:30",
-      "bars_since_signal": 53,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:30",
-          "price": 7.56
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "NU",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 12.64,
-      "open_high": 12.63,
-      "open_low": 12.28,
-      "open_range": 0.35,
-      "vwap": 12.71,
-      "ema200": 12.6,
-      "above_ema200": true,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 2.52,
-      "volume": 56125833,
-      "targets": [
-        13.33,
-        14.03,
-        14.73,
-        15.43,
-        16.13
-      ],
-      "targets_hit": 0,
-      "next_target": 13.33,
-      "next_target_pct": 5.5,
-      "last_signal_time": "14:05",
-      "bars_since_signal": 22,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:50",
-          "price": 12.7
-        },
-        {
-          "kind": "Sell",
-          "time": "13:10",
-          "price": 12.73
-        },
-        {
-          "kind": "Buy",
-          "time": "13:20",
-          "price": 12.77
-        },
-        {
-          "kind": "Sell",
-          "time": "14:05",
-          "price": 12.72
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "NVDA",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 127.44,
-      "open_high": 126.48,
-      "open_low": 125.0,
-      "open_range": 1.48,
-      "vwap": 126.34,
-      "ema200": 127.94,
-      "above_ema200": false,
-      "entry_price": 126.6,
-      "change_pct": 0.66,
-      "day_change_pct": 1.37,
-      "volume": 299948895,
-      "targets": [
-        129.44,
-        132.4,
-        135.36,
-        138.32,
-        141.28
-      ],
-      "targets_hit": 0,
-      "next_target": 129.44,
-      "next_target_pct": 1.57,
+      "next_target": 1403.71,
+      "next_target_pct": 2.99,
       "last_signal_time": "11:15",
       "bars_since_signal": 56,
       "signals": [
         {
           "kind": "Buy",
           "time": "11:15",
-          "price": 126.6
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "ORCL",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 97.2,
-      "open_high": 98.16,
-      "open_low": 95.35,
-      "open_range": 2.81,
-      "vwap": 97.75,
-      "ema200": 97.71,
-      "above_ema200": false,
-      "entry_price": 98.17,
-      "change_pct": -0.98,
-      "day_change_pct": 1.24,
-      "volume": 23274807,
-      "targets": [
-        103.78,
-        109.4,
-        115.02,
-        120.64,
-        126.26
-      ],
-      "targets_hit": 0,
-      "next_target": 103.78,
-      "next_target_pct": 6.77,
-      "last_signal_time": "10:30",
-      "bars_since_signal": 65,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:30",
-          "price": 98.17
+          "price": 1377.19
         }
       ],
       "active": false
     },
     {
-      "ticker": "OXY",
-      "session_date": "2026-12-11",
+      "ticker": "LMT",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 50.13,
-      "open_high": 50.58,
-      "open_low": 49.97,
-      "open_range": 0.6,
-      "vwap": 50.2,
-      "ema200": 51.86,
+      "price": 610.28,
+      "open_high": 612.15,
+      "open_low": 607.31,
+      "open_range": 4.84,
+      "vwap": 607.67,
+      "ema200": 612.14,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -0.88,
-      "volume": 8614506,
+      "day_change_pct": 0.05,
+      "volume": 504012,
       "targets": [
-        51.78,
-        52.99,
-        54.2,
-        55.41,
-        56.62
+        621.84,
+        631.53,
+        641.21,
+        650.9,
+        660.58
       ],
       "targets_hit": 0,
-      "next_target": 51.78,
-      "next_target_pct": 3.3,
+      "next_target": 621.84,
+      "next_target_pct": 1.89,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": false
+    },
+    {
+      "ticker": "MA",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 656.58,
+      "open_high": 662.59,
+      "open_low": 658.71,
+      "open_range": 3.88,
+      "vwap": 658.43,
+      "ema200": 662.1,
+      "above_ema200": false,
+      "entry_price": 663.07,
+      "change_pct": -0.98,
+      "day_change_pct": -0.69,
+      "volume": 1973010,
+      "targets": [
+        670.35,
+        678.11,
+        685.87,
+        693.63,
+        701.39
+      ],
+      "targets_hit": 0,
+      "next_target": 670.35,
+      "next_target_pct": 2.1,
+      "last_signal_time": "09:45",
+      "bars_since_signal": 74,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 663.07
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MARA",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 4.39,
+      "open_high": 4.67,
+      "open_low": 4.46,
+      "open_range": 0.21,
+      "vwap": 4.44,
+      "ema200": 4.64,
+      "above_ema200": false,
+      "entry_price": 4.69,
+      "change_pct": -6.58,
+      "day_change_pct": -3.01,
+      "volume": 38686751,
+      "targets": [
+        5.09,
+        5.5,
+        5.92,
+        6.34,
+        6.75
+      ],
+      "targets_hit": 0,
+      "next_target": 5.09,
+      "next_target_pct": 16.0,
+      "last_signal_time": "09:35",
+      "bars_since_signal": 76,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 4.69
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MCD",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 287.52,
+      "open_high": 287.0,
+      "open_low": 285.29,
+      "open_range": 1.71,
+      "vwap": 287.38,
+      "ema200": 286.07,
+      "above_ema200": true,
+      "entry_price": 287.31,
+      "change_pct": 0.07,
+      "day_change_pct": 0.24,
+      "volume": 3726401,
+      "targets": [
+        290.43,
+        293.86,
+        297.29,
+        300.72,
+        304.15
+      ],
+      "targets_hit": 0,
+      "next_target": 290.43,
+      "next_target_pct": 1.01,
+      "last_signal_time": "12:30",
+      "bars_since_signal": 41,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:55",
+          "price": 287.3
+        },
+        {
+          "kind": "Sell",
+          "time": "12:05",
+          "price": 287.0
+        },
+        {
+          "kind": "Buy",
+          "time": "12:10",
+          "price": 287.37
+        },
+        {
+          "kind": "Sell",
+          "time": "12:20",
+          "price": 287.06
+        },
+        {
+          "kind": "Buy",
+          "time": "12:30",
+          "price": 287.31
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "META",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 659.06,
+      "open_high": 689.58,
+      "open_low": 678.41,
+      "open_range": 11.17,
+      "vwap": 673.37,
+      "ema200": 667.69,
+      "above_ema200": false,
+      "entry_price": 689.84,
+      "change_pct": -4.46,
+      "day_change_pct": -4.08,
+      "volume": 13731837,
+      "targets": [
+        711.92,
+        734.26,
+        756.6,
+        778.94,
+        801.28
+      ],
+      "targets_hit": 0,
+      "next_target": 711.92,
+      "next_target_pct": 8.02,
+      "last_signal_time": "09:45",
+      "bars_since_signal": 74,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 689.84
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MRNA",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 227.18,
+      "open_high": 238.2,
+      "open_low": 231.28,
+      "open_range": 6.91,
+      "vwap": 231.45,
+      "ema200": 236.48,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.78,
+      "volume": 4907400,
+      "targets": [
+        252.03,
+        265.86,
+        279.69,
+        293.52,
+        307.35
+      ],
+      "targets_hit": 0,
+      "next_target": 252.03,
+      "next_target_pct": 10.94,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": false
+    },
+    {
+      "ticker": "MRVL",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 147.53,
+      "open_high": 157.83,
+      "open_low": 151.44,
+      "open_range": 6.39,
+      "vwap": 154.39,
+      "ema200": 151.17,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.77,
+      "volume": 18982426,
+      "targets": [
+        170.61,
+        183.39,
+        196.17,
+        208.95,
+        221.73
+      ],
+      "targets_hit": 0,
+      "next_target": 170.61,
+      "next_target_pct": 15.64,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 158.63
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 157.22
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MS",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 160.41,
+      "open_high": 163.07,
+      "open_low": 162.24,
+      "open_range": 0.83,
+      "vwap": 161.36,
+      "ema200": 162.7,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.41,
+      "volume": 4771476,
+      "targets": [
+        164.73,
+        166.39,
+        168.05,
+        169.71,
+        171.37
+      ],
+      "targets_hit": 0,
+      "next_target": 164.73,
+      "next_target_pct": 2.69,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:40",
+          "price": 163.18
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 162.91
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MSFT",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 428.23,
+      "open_high": 440.88,
+      "open_low": 437.26,
+      "open_range": 3.62,
+      "vwap": 435.14,
+      "ema200": 439.59,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.71,
+      "volume": 22662816,
+      "targets": [
+        448.13,
+        455.37,
+        462.62,
+        469.86,
+        477.11
+      ],
+      "targets_hit": 0,
+      "next_target": 448.13,
+      "next_target_pct": 4.65,
+      "last_signal_time": "09:50",
+      "bars_since_signal": 73,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 441.32
+        },
+        {
+          "kind": "Sell",
+          "time": "09:50",
+          "price": 439.85
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MSTR",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 59.07,
+      "open_high": 61.56,
+      "open_low": 60.38,
+      "open_range": 1.18,
+      "vwap": 60.74,
+      "ema200": 61.76,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.67,
+      "volume": 19952834,
+      "targets": [
+        63.92,
+        66.28,
+        68.64,
+        71.0,
+        73.36
+      ],
+      "targets_hit": 0,
+      "next_target": 63.92,
+      "next_target_pct": 8.21,
+      "last_signal_time": "11:20",
+      "bars_since_signal": 55,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 62.52
+        },
+        {
+          "kind": "Sell",
+          "time": "09:50",
+          "price": 61.1
+        },
+        {
+          "kind": "Buy",
+          "time": "10:40",
+          "price": 62.2
+        },
+        {
+          "kind": "Sell",
+          "time": "11:20",
+          "price": 61.35
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "MU",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 738.38,
+      "open_high": 787.1,
+      "open_low": 765.69,
+      "open_range": 21.41,
+      "vwap": 779.49,
+      "ema200": 758.97,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -4.3,
+      "volume": 37896723,
+      "targets": [
+        829.92,
+        872.74,
+        915.56,
+        958.38,
+        1001.2
+      ],
+      "targets_hit": 0,
+      "next_target": 829.92,
+      "next_target_pct": 12.4,
+      "last_signal_time": "10:40",
+      "bars_since_signal": 63,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 795.26
+        },
+        {
+          "kind": "Sell",
+          "time": "10:40",
+          "price": 791.39
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "NFLX",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 59.38,
+      "open_high": 62.27,
+      "open_low": 61.06,
+      "open_range": 1.21,
+      "vwap": 59.72,
+      "ema200": 60.01,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -4.56,
+      "volume": 40460832,
+      "targets": [
+        64.69,
+        67.11,
+        69.53,
+        71.95,
+        74.37
+      ],
+      "targets_hit": 0,
+      "next_target": 64.69,
+      "next_target_pct": 8.94,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": true
+    },
+    {
+      "ticker": "NIO",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 2.77,
+      "open_high": 2.82,
+      "open_low": 2.73,
+      "open_range": 0.09,
+      "vwap": 2.8,
+      "ema200": 2.66,
+      "above_ema200": true,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": 0.91,
+      "volume": 89441344,
+      "targets": [
+        2.99,
+        3.16,
+        3.33,
+        3.5,
+        3.67
+      ],
+      "targets_hit": 0,
+      "next_target": 2.99,
+      "next_target_pct": 7.76,
+      "last_signal_time": "10:55",
+      "bars_since_signal": 60,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 2.85
+        },
+        {
+          "kind": "Sell",
+          "time": "10:05",
+          "price": 2.81
+        },
+        {
+          "kind": "Buy",
+          "time": "10:25",
+          "price": 2.84
+        },
+        {
+          "kind": "Sell",
+          "time": "10:55",
+          "price": 2.83
+        }
+      ],
+      "active": true
+    },
+    {
+      "ticker": "NKE",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 34.52,
+      "open_high": 34.86,
+      "open_low": 34.33,
+      "open_range": 0.53,
+      "vwap": 34.71,
+      "ema200": 34.65,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.38,
+      "volume": 27481295,
+      "targets": [
+        35.92,
+        36.98,
+        38.04,
+        39.1,
+        40.16
+      ],
+      "targets_hit": 0,
+      "next_target": 35.92,
+      "next_target_pct": 4.05,
+      "last_signal_time": "11:10",
+      "bars_since_signal": 57,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 34.9
+        },
+        {
+          "kind": "Sell",
+          "time": "11:10",
+          "price": 34.82
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "NVDA",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 123.55,
+      "open_high": 129.34,
+      "open_low": 126.88,
+      "open_range": 2.46,
+      "vwap": 127.0,
+      "ema200": 127.06,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.9,
+      "volume": 260639930,
+      "targets": [
+        134.26,
+        139.18,
+        144.1,
+        149.02,
+        153.94
+      ],
+      "targets_hit": 0,
+      "next_target": 134.26,
+      "next_target_pct": 8.67,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": true
+    },
+    {
+      "ticker": "ORCL",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 98.62,
+      "open_high": 101.83,
+      "open_low": 99.5,
+      "open_range": 2.33,
+      "vwap": 100.54,
+      "ema200": 99.29,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.95,
+      "volume": 49764606,
+      "targets": [
+        106.49,
+        111.15,
+        115.81,
+        120.47,
+        125.13
+      ],
+      "targets_hit": 0,
+      "next_target": 106.49,
+      "next_target_pct": 7.97,
+      "last_signal_time": "11:10",
+      "bars_since_signal": 57,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 102.98
+        },
+        {
+          "kind": "Sell",
+          "time": "11:10",
+          "price": 102.3
+        }
+      ],
+      "active": true
+    },
+    {
+      "ticker": "OXY",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 49.12,
+      "open_high": 50.52,
+      "open_low": 50.25,
+      "open_range": 0.27,
+      "vwap": 49.65,
+      "ema200": 50.62,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.47,
+      "volume": 5533732,
+      "targets": [
+        51.06,
+        51.6,
+        52.14,
+        52.68,
+        53.22
+      ],
+      "targets_hit": 0,
+      "next_target": 51.06,
+      "next_target_pct": 3.94,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -3846,65 +3134,65 @@
     },
     {
       "ticker": "PFE",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 27.82,
-      "open_high": 28.17,
-      "open_low": 28.01,
-      "open_range": 0.16,
-      "vwap": 28.01,
-      "ema200": 28.22,
+      "price": 27.94,
+      "open_high": 27.76,
+      "open_low": 27.51,
+      "open_range": 0.25,
+      "vwap": 27.79,
+      "ema200": 27.99,
       "above_ema200": false,
-      "entry_price": 28.18,
-      "change_pct": -1.3,
-      "day_change_pct": -0.98,
-      "volume": 19964730,
+      "entry_price": 27.82,
+      "change_pct": 0.43,
+      "day_change_pct": 0.9,
+      "volume": 33817277,
       "targets": [
-        28.48,
-        28.79,
-        29.1,
-        29.41,
-        29.72
+        28.26,
+        28.76,
+        29.26,
+        29.76,
+        30.26
       ],
       "targets_hit": 0,
-      "next_target": 28.48,
-      "next_target_pct": 2.37,
-      "last_signal_time": "11:15",
-      "bars_since_signal": 56,
+      "next_target": 28.26,
+      "next_target_pct": 1.15,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "11:15",
-          "price": 28.18
+          "time": "09:55",
+          "price": 27.82
         }
       ],
       "active": false
     },
     {
       "ticker": "PINS",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 20.51,
-      "open_high": 20.96,
-      "open_low": 20.32,
-      "open_range": 0.64,
-      "vwap": 20.5,
-      "ema200": 20.41,
-      "above_ema200": true,
+      "price": 19.57,
+      "open_high": 20.75,
+      "open_low": 19.94,
+      "open_range": 0.81,
+      "vwap": 19.88,
+      "ema200": 20.09,
+      "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 0.39,
-      "volume": 7659886,
+      "day_change_pct": -5.55,
+      "volume": 6989306,
       "targets": [
-        22.23,
-        23.5,
-        24.78,
-        26.05,
-        27.32
+        22.37,
+        23.99,
+        25.61,
+        27.23,
+        28.85
       ],
       "targets_hit": 0,
-      "next_target": 22.23,
-      "next_target_pct": 8.4,
+      "next_target": 22.37,
+      "next_target_pct": 14.31,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -3912,209 +3200,227 @@
     },
     {
       "ticker": "PLTR",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 179.81,
-      "open_high": 178.29,
-      "open_low": 174.5,
-      "open_range": 3.79,
-      "vwap": 178.57,
-      "ema200": 181.62,
+      "price": 175.9,
+      "open_high": 181.45,
+      "open_low": 176.84,
+      "open_range": 4.61,
+      "vwap": 178.78,
+      "ema200": 179.84,
       "above_ema200": false,
-      "entry_price": 178.48,
-      "change_pct": 0.75,
-      "day_change_pct": 0.86,
-      "volume": 14046591,
+      "entry_price": 181.64,
+      "change_pct": -3.16,
+      "day_change_pct": -1.73,
+      "volume": 12612448,
       "targets": [
-        185.86,
-        193.43,
-        201.0,
-        208.57,
-        216.14
+        190.66,
+        199.87,
+        209.08,
+        218.29,
+        227.5
       ],
       "targets_hit": 0,
-      "next_target": 185.86,
-      "next_target_pct": 3.36,
-      "last_signal_time": "10:45",
-      "bars_since_signal": 62,
+      "next_target": 190.66,
+      "next_target_pct": 8.39,
+      "last_signal_time": "11:00",
+      "bars_since_signal": 59,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:45",
-          "price": 178.48
+          "time": "09:35",
+          "price": 182.4
+        },
+        {
+          "kind": "Sell",
+          "time": "09:50",
+          "price": 180.66
+        },
+        {
+          "kind": "Buy",
+          "time": "10:15",
+          "price": 182.18
+        },
+        {
+          "kind": "Sell",
+          "time": "10:50",
+          "price": 180.84
+        },
+        {
+          "kind": "Buy",
+          "time": "11:00",
+          "price": 181.64
         }
       ],
       "active": false
     },
     {
       "ticker": "PYPL",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 55.47,
-      "open_high": 54.91,
-      "open_low": 54.51,
-      "open_range": 0.4,
-      "vwap": 55.35,
-      "ema200": 55.64,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 54.4,
+      "open_high": 56.23,
+      "open_low": 55.0,
+      "open_range": 1.23,
+      "vwap": 55.18,
+      "ema200": 55.34,
       "above_ema200": false,
-      "entry_price": 54.92,
-      "change_pct": 0.99,
-      "day_change_pct": 1.59,
-      "volume": 5031814,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -3.03,
+      "volume": 5932462,
       "targets": [
-        55.71,
-        56.51,
-        57.31,
-        58.11,
-        58.91
+        58.69,
+        61.15,
+        63.61,
+        66.07,
+        68.53
       ],
-      "targets_hit": 1,
-      "next_target": 56.51,
-      "next_target_pct": 1.87,
-      "last_signal_time": "10:25",
-      "bars_since_signal": 66,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:25",
-          "price": 54.92
-        }
-      ],
+      "targets_hit": 0,
+      "next_target": 58.69,
+      "next_target_pct": 7.89,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "QCOM",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 155.78,
-      "open_high": 154.55,
-      "open_low": 152.27,
-      "open_range": 2.28,
-      "vwap": 155.34,
-      "ema200": 155.73,
-      "above_ema200": true,
-      "entry_price": 154.81,
-      "change_pct": 0.63,
-      "day_change_pct": 1.69,
-      "volume": 4965750,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 148.34,
+      "open_high": 155.35,
+      "open_low": 153.5,
+      "open_range": 1.85,
+      "vwap": 151.13,
+      "ema200": 153.22,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -4.48,
+      "volume": 6103005,
       "targets": [
-        159.11,
-        163.67,
-        168.23,
-        172.79,
-        177.35
+        159.05,
+        162.75,
+        166.45,
+        170.15,
+        173.85
       ],
       "targets_hit": 0,
-      "next_target": 159.11,
-      "next_target_pct": 2.14,
-      "last_signal_time": "11:15",
-      "bars_since_signal": 56,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:15",
-          "price": 154.81
-        }
-      ],
+      "next_target": 159.05,
+      "next_target_pct": 7.22,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": false
     },
     {
       "ticker": "QQQ",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 640.41,
-      "open_high": 636.58,
-      "open_low": 633.16,
-      "open_range": 3.42,
-      "vwap": 639.33,
-      "ema200": 642.01,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 631.76,
+      "open_high": 645.77,
+      "open_low": 641.01,
+      "open_range": 4.76,
+      "vwap": 641.96,
+      "ema200": 640.74,
       "above_ema200": false,
-      "entry_price": 637.22,
-      "change_pct": 0.5,
-      "day_change_pct": 1.07,
-      "volume": 49084856,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.53,
+      "volume": 44008807,
       "targets": [
-        643.41,
-        650.24,
-        657.07,
-        663.9,
-        670.73
+        655.29,
+        664.8,
+        674.32,
+        683.84,
+        693.36
       ],
-      "targets_hit": 1,
-      "next_target": 650.24,
-      "next_target_pct": 1.53,
-      "last_signal_time": "10:20",
-      "bars_since_signal": 67,
+      "targets_hit": 0,
+      "next_target": 655.29,
+      "next_target_pct": 3.72,
+      "last_signal_time": "10:35",
+      "bars_since_signal": 64,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:20",
-          "price": 637.22
+          "time": "09:35",
+          "price": 648.5
+        },
+        {
+          "kind": "Sell",
+          "time": "10:35",
+          "price": 646.92
         }
       ],
       "active": false
     },
     {
       "ticker": "RBLX",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 71.58,
-      "open_high": 73.61,
-      "open_low": 71.01,
-      "open_range": 2.6,
-      "vwap": 72.4,
-      "ema200": 70.72,
-      "above_ema200": true,
-      "entry_price": 73.98,
-      "change_pct": -3.24,
-      "day_change_pct": -0.9,
-      "volume": 10762378,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 70.48,
+      "open_high": 73.83,
+      "open_low": 72.34,
+      "open_range": 1.5,
+      "vwap": 71.36,
+      "ema200": 70.91,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -4.14,
+      "volume": 17270588,
       "targets": [
-        78.8,
-        83.99,
-        89.18,
-        94.37,
-        99.56
+        76.83,
+        79.82,
+        82.81,
+        85.8,
+        88.79
       ],
       "targets_hit": 0,
-      "next_target": 78.8,
-      "next_target_pct": 10.08,
-      "last_signal_time": "11:05",
-      "bars_since_signal": 58,
+      "next_target": 76.83,
+      "next_target_pct": 9.0,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "11:05",
-          "price": 73.98
+          "time": "09:45",
+          "price": 74.15
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 73.19
         }
       ],
       "active": false
     },
     {
       "ticker": "RIG",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 4.47,
-      "open_high": 4.66,
-      "open_low": 4.57,
-      "open_range": 0.09,
-      "vwap": 4.53,
-      "ema200": 4.7,
+      "price": 4.3,
+      "open_high": 4.58,
+      "open_low": 4.5,
+      "open_range": 0.08,
+      "vwap": 4.37,
+      "ema200": 4.5,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -3.98,
-      "volume": 48679896,
+      "day_change_pct": -6.22,
+      "volume": 38959824,
       "targets": [
-        4.84,
-        5.02,
-        5.2,
-        5.38,
-        5.56
+        4.74,
+        4.9,
+        5.06,
+        5.22,
+        5.38
       ],
       "targets_hit": 0,
-      "next_target": 4.84,
-      "next_target_pct": 8.4,
+      "next_target": 4.74,
+      "next_target_pct": 10.36,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -4122,201 +3428,188 @@
     },
     {
       "ticker": "RIOT",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 16.45,
-      "open_high": 18.29,
-      "open_low": 17.68,
-      "open_range": 0.61,
-      "vwap": 17.1,
-      "ema200": 17.47,
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 16.16,
+      "open_high": 16.85,
+      "open_low": 16.31,
+      "open_range": 0.54,
+      "vwap": 16.37,
+      "ema200": 16.84,
       "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -8.72,
-      "volume": 18900129,
+      "entry_price": 16.98,
+      "change_pct": -4.86,
+      "day_change_pct": -1.25,
+      "volume": 13765832,
       "targets": [
-        19.51,
-        20.73,
-        21.95,
-        23.17,
-        24.39
+        17.93,
+        19.01,
+        20.09,
+        21.17,
+        22.25
       ],
       "targets_hit": 0,
-      "next_target": 19.51,
-      "next_target_pct": 18.6,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
+      "next_target": 17.93,
+      "next_target_pct": 10.99,
+      "last_signal_time": "10:15",
+      "bars_since_signal": 68,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:50",
+          "price": 16.93
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 16.72
+        },
+        {
+          "kind": "Buy",
+          "time": "10:15",
+          "price": 16.98
+        }
+      ],
       "active": false
     },
     {
       "ticker": "RIVN",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 11.98,
-      "open_high": 11.35,
-      "open_low": 11.03,
-      "open_range": 0.32,
-      "vwap": 11.69,
-      "ema200": 11.53,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 11.91,
+      "open_high": 12.24,
+      "open_low": 12.04,
+      "open_range": 0.2,
+      "vwap": 12.1,
+      "ema200": 11.82,
       "above_ema200": true,
-      "entry_price": 11.41,
-      "change_pct": 4.99,
-      "day_change_pct": 8.61,
-      "volume": 36797478,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.5,
+      "volume": 34911363,
       "targets": [
-        11.99,
-        12.63,
-        13.27,
-        13.91,
-        14.55
+        12.64,
+        13.04,
+        13.44,
+        13.84,
+        14.24
       ],
-      "targets_hit": 1,
-      "next_target": 12.63,
-      "next_target_pct": 5.38,
-      "last_signal_time": "09:40",
-      "bars_since_signal": 75,
+      "targets_hit": 0,
+      "next_target": 12.64,
+      "next_target_pct": 6.08,
+      "last_signal_time": "10:20",
+      "bars_since_signal": 67,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:40",
-          "price": 11.41
+          "time": "09:35",
+          "price": 12.3
+        },
+        {
+          "kind": "Sell",
+          "time": "10:20",
+          "price": 12.2
         }
       ],
       "active": false
     },
     {
       "ticker": "SBUX",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 102.73,
-      "open_high": 105.28,
-      "open_low": 104.73,
-      "open_range": 0.55,
-      "vwap": 103.83,
-      "ema200": 105.01,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -2.14,
-      "volume": 4505773,
-      "targets": [
-        106.39,
-        107.49,
-        108.6,
-        109.71,
-        110.81
-      ],
-      "targets_hit": 0,
-      "next_target": 106.39,
-      "next_target_pct": 3.56,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": false
-    },
-    {
-      "ticker": "SCHW",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 90.38,
-      "open_high": 92.35,
-      "open_low": 90.91,
-      "open_range": 1.43,
-      "vwap": 91.06,
-      "ema200": 91.92,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -1.33,
-      "volume": 9168722,
-      "targets": [
-        95.21,
-        98.08,
-        100.95,
-        103.82,
-        106.69
-      ],
-      "targets_hit": 0,
-      "next_target": 95.21,
-      "next_target_pct": 5.35,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": false
-    },
-    {
-      "ticker": "SHOP",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 1,
-      "price": 161.45,
-      "open_high": 150.0,
-      "open_low": 146.65,
-      "open_range": 3.35,
-      "vwap": 157.53,
-      "ema200": 152.92,
+      "price": 104.43,
+      "open_high": 104.04,
+      "open_low": 103.13,
+      "open_range": 0.91,
+      "vwap": 103.85,
+      "ema200": 104.29,
       "above_ema200": true,
-      "entry_price": 155.38,
-      "change_pct": 3.9,
-      "day_change_pct": 10.02,
-      "volume": 24629674,
+      "entry_price": 104.09,
+      "change_pct": 0.33,
+      "day_change_pct": 1.17,
+      "volume": 8042964,
       "targets": [
-        156.7,
-        163.4,
-        170.1,
-        176.8,
-        183.5
+        105.86,
+        107.68,
+        109.5,
+        111.32,
+        113.14
       ],
-      "targets_hit": 1,
-      "next_target": 163.4,
-      "next_target_pct": 1.21,
+      "targets_hit": 0,
+      "next_target": 105.86,
+      "next_target_pct": 1.37,
       "last_signal_time": "14:30",
       "bars_since_signal": 17,
       "signals": [
         {
           "kind": "Buy",
-          "time": "09:50",
-          "price": 150.14
-        },
-        {
-          "kind": "Sell",
-          "time": "13:50",
-          "price": 154.7
-        },
-        {
-          "kind": "Buy",
           "time": "14:30",
-          "price": 155.38
+          "price": 104.09
         }
       ],
-      "active": true
+      "active": false
+    },
+    {
+      "ticker": "SCHW",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 91.04,
+      "open_high": 91.5,
+      "open_low": 90.36,
+      "open_range": 1.14,
+      "vwap": 91.26,
+      "ema200": 91.56,
+      "above_ema200": false,
+      "entry_price": 91.65,
+      "change_pct": -0.67,
+      "day_change_pct": 0.41,
+      "volume": 9173347,
+      "targets": [
+        93.79,
+        96.08,
+        98.37,
+        100.66,
+        102.95
+      ],
+      "targets_hit": 0,
+      "next_target": 93.79,
+      "next_target_pct": 3.02,
+      "last_signal_time": "11:10",
+      "bars_since_signal": 57,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "11:10",
+          "price": 91.65
+        }
+      ],
+      "active": false
     },
     {
       "ticker": "SLB",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 44.1,
-      "open_high": 45.2,
-      "open_low": 44.65,
-      "open_range": 0.55,
-      "vwap": 44.6,
-      "ema200": 46.0,
+      "price": 42.65,
+      "open_high": 44.3,
+      "open_low": 43.72,
+      "open_range": 0.58,
+      "vwap": 43.18,
+      "ema200": 44.46,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -2.24,
-      "volume": 10907171,
+      "day_change_pct": -3.72,
+      "volume": 8850584,
       "targets": [
-        46.3,
-        47.4,
-        48.5,
-        49.6,
-        50.7
+        45.46,
+        46.62,
+        47.78,
+        48.94,
+        50.1
       ],
       "targets_hit": 0,
-      "next_target": 46.3,
-      "next_target_pct": 4.99,
+      "next_target": 45.46,
+      "next_target_pct": 6.59,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
@@ -4324,675 +3617,660 @@
     },
     {
       "ticker": "SMCI",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 21.58,
-      "open_high": 22.49,
-      "open_low": 21.92,
-      "open_range": 0.57,
-      "vwap": 21.8,
-      "ema200": 22.32,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 21.19,
+      "open_high": 21.92,
+      "open_low": 21.38,
+      "open_range": 0.54,
+      "vwap": 21.69,
+      "ema200": 21.92,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -3.32,
-      "volume": 30843556,
+      "day_change_pct": -1.62,
+      "volume": 23092445,
       "targets": [
-        23.63,
-        24.77,
-        25.91,
-        27.05,
-        28.19
+        23.0,
+        24.08,
+        25.16,
+        26.24,
+        27.32
       ],
       "targets_hit": 0,
-      "next_target": 23.63,
-      "next_target_pct": 9.5,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
+      "next_target": 23.0,
+      "next_target_pct": 8.54,
+      "last_signal_time": "10:45",
+      "bars_since_signal": 62,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 22.16
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 21.95
+        },
+        {
+          "kind": "Buy",
+          "time": "10:20",
+          "price": 22.16
+        },
+        {
+          "kind": "Sell",
+          "time": "10:45",
+          "price": 21.94
+        }
+      ],
       "active": false
     },
     {
       "ticker": "SNAP",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 5.41,
-      "open_high": 5.41,
-      "open_low": 5.14,
-      "open_range": 0.27,
-      "vwap": 5.38,
-      "ema200": 5.32,
-      "above_ema200": true,
-      "entry_price": 5.42,
-      "change_pct": -0.18,
-      "day_change_pct": 5.25,
-      "volume": 22416688,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 5.36,
+      "open_high": 5.53,
+      "open_low": 5.42,
+      "open_range": 0.11,
+      "vwap": 5.47,
+      "ema200": 5.39,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.37,
+      "volume": 26654349,
       "targets": [
-        5.95,
-        6.49,
-        7.03,
-        7.57,
-        8.11
+        5.76,
+        5.99,
+        6.22,
+        6.45,
+        6.68
       ],
       "targets_hit": 0,
-      "next_target": 5.95,
-      "next_target_pct": 9.98,
-      "last_signal_time": "10:50",
-      "bars_since_signal": 61,
+      "next_target": 5.76,
+      "next_target_pct": 7.56,
+      "last_signal_time": "10:10",
+      "bars_since_signal": 69,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:50",
-          "price": 5.42
+          "time": "09:35",
+          "price": 5.55
+        },
+        {
+          "kind": "Sell",
+          "time": "10:10",
+          "price": 5.59
         }
       ],
       "active": false
     },
     {
       "ticker": "SNDK",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 85.56,
-      "open_high": 87.11,
-      "open_low": 85.04,
-      "open_range": 2.07,
-      "vwap": 85.59,
-      "ema200": 87.38,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 86.17,
+      "open_high": 91.12,
+      "open_low": 86.64,
+      "open_range": 4.48,
+      "vwap": 90.13,
+      "ema200": 88.38,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -1.19,
-      "volume": 85202434,
+      "day_change_pct": -0.62,
+      "volume": 95741266,
       "targets": [
-        91.25,
-        95.4,
-        99.54,
-        103.68,
-        107.82
+        100.08,
+        109.04,
+        118.0,
+        126.96,
+        135.92
       ],
       "targets_hit": 0,
-      "next_target": 91.25,
-      "next_target_pct": 6.66,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
+      "next_target": 100.08,
+      "next_target_pct": 16.14,
+      "last_signal_time": "10:30",
+      "bars_since_signal": 65,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:35",
+          "price": 92.89
+        },
+        {
+          "kind": "Sell",
+          "time": "10:30",
+          "price": 91.43
+        }
+      ],
       "active": true
     },
     {
       "ticker": "SOFI",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 12.74,
-      "open_high": 12.76,
-      "open_low": 12.65,
-      "open_range": 0.1,
-      "vwap": 12.85,
-      "ema200": 12.87,
+      "price": 12.44,
+      "open_high": 12.9,
+      "open_low": 12.79,
+      "open_range": 0.11,
+      "vwap": 12.63,
+      "ema200": 12.75,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 0.39,
-      "volume": 58276313,
+      "day_change_pct": -3.27,
+      "volume": 55169016,
       "targets": [
-        12.96,
-        13.16,
-        13.37,
-        13.57,
-        13.78
+        13.11,
+        13.32,
+        13.53,
+        13.75,
+        13.96
       ],
-      "targets_hit": 1,
-      "next_target": 13.16,
-      "next_target_pct": 3.32,
-      "last_signal_time": "14:20",
-      "bars_since_signal": 19,
+      "targets_hit": 0,
+      "next_target": 13.11,
+      "next_target_pct": 5.39,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:30",
-          "price": 12.84
+          "time": "09:35",
+          "price": 12.94
         },
         {
           "kind": "Sell",
-          "time": "14:20",
-          "price": 12.86
+          "time": "09:55",
+          "price": 12.83
         }
       ],
       "active": true
     },
     {
       "ticker": "SPCX",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 144.86,
-      "open_high": 139.59,
-      "open_low": 137.23,
-      "open_range": 2.36,
-      "vwap": 141.26,
-      "ema200": 139.08,
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 146.86,
+      "open_high": 147.17,
+      "open_low": 143.79,
+      "open_range": 3.38,
+      "vwap": 146.97,
+      "ema200": 143.36,
       "above_ema200": true,
-      "entry_price": 142.94,
-      "change_pct": 1.34,
-      "day_change_pct": 4.47,
-      "volume": 148543774,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": 1.39,
+      "volume": 101981259,
       "targets": [
-        144.3,
-        149.01,
-        153.73,
-        158.44,
-        163.15
+        153.93,
+        160.69,
+        167.45,
+        174.21,
+        180.97
       ],
-      "targets_hit": 1,
-      "next_target": 149.01,
-      "next_target_pct": 2.87,
-      "last_signal_time": "15:50",
-      "bars_since_signal": 1,
+      "targets_hit": 0,
+      "next_target": 153.93,
+      "next_target_pct": 4.81,
+      "last_signal_time": "11:20",
+      "bars_since_signal": 55,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:00",
-          "price": 139.73
+          "time": "09:35",
+          "price": 148.47
         },
         {
           "kind": "Sell",
-          "time": "11:45",
-          "price": 140.09
+          "time": "10:10",
+          "price": 147.05
         },
         {
           "kind": "Buy",
-          "time": "12:00",
-          "price": 141.35
+          "time": "10:15",
+          "price": 147.38
         },
         {
           "kind": "Sell",
-          "time": "12:30",
-          "price": 140.39
+          "time": "10:25",
+          "price": 146.87
         },
         {
           "kind": "Buy",
-          "time": "13:20",
-          "price": 140.97
+          "time": "11:05",
+          "price": 147.41
         },
         {
           "kind": "Sell",
-          "time": "14:20",
-          "price": 140.63
-        },
-        {
-          "kind": "Buy",
-          "time": "15:50",
-          "price": 142.94
+          "time": "11:20",
+          "price": 146.85
         }
       ],
       "active": true
     },
     {
       "ticker": "SPY",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 705.37,
-      "open_high": 706.2,
-      "open_low": 702.83,
-      "open_range": 3.37,
-      "vwap": 707.02,
-      "ema200": 711.15,
+      "price": 697.39,
+      "open_high": 709.11,
+      "open_low": 706.75,
+      "open_range": 2.36,
+      "vwap": 703.34,
+      "ema200": 707.04,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 0.36,
-      "volume": 55002468,
+      "day_change_pct": -1.44,
+      "volume": 45006878,
       "targets": [
-        712.94,
-        719.68,
-        726.42,
-        733.16,
-        739.9
+        713.83,
+        718.55,
+        723.27,
+        727.99,
+        732.71
       ],
       "targets_hit": 0,
-      "next_target": 712.94,
-      "next_target_pct": 1.07,
-      "last_signal_time": "15:00",
-      "bars_since_signal": 11,
+      "next_target": 713.83,
+      "next_target_pct": 2.36,
+      "last_signal_time": "09:55",
+      "bars_since_signal": 72,
       "signals": [
         {
           "kind": "Buy",
-          "time": "10:30",
-          "price": 706.77
+          "time": "09:35",
+          "price": 710.49
         },
         {
           "kind": "Sell",
-          "time": "15:00",
-          "price": 706.63
+          "time": "09:55",
+          "price": 709.3
         }
       ],
       "active": false
     },
     {
       "ticker": "STLA",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 3.35,
-      "open_high": 3.37,
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 3.07,
+      "open_high": 3.39,
       "open_low": 3.28,
-      "open_range": 0.09,
-      "vwap": 3.34,
-      "ema200": 3.3,
-      "above_ema200": true,
-      "entry_price": 3.38,
-      "change_pct": -1.1,
-      "day_change_pct": 1.98,
-      "volume": 51067409,
+      "open_range": 0.11,
+      "vwap": 3.16,
+      "ema200": 3.2,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -9.17,
+      "volume": 75240528,
       "targets": [
-        3.56,
-        3.75,
-        3.94,
-        4.13,
-        4.32
+        3.62,
+        3.85,
+        4.07,
+        4.3,
+        4.53
       ],
       "targets_hit": 0,
-      "next_target": 3.56,
-      "next_target_pct": 6.43,
-      "last_signal_time": "10:50",
-      "bars_since_signal": 61,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:50",
-          "price": 3.38
-        }
-      ],
+      "next_target": 3.62,
+      "next_target_pct": 17.84,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": true
     },
     {
-      "ticker": "TEVA",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 37.23,
-      "open_high": 37.69,
-      "open_low": 36.9,
-      "open_range": 0.79,
-      "vwap": 37.35,
-      "ema200": 37.84,
-      "above_ema200": false,
-      "entry_price": 37.72,
-      "change_pct": -1.3,
-      "day_change_pct": -1.01,
-      "volume": 15156135,
+      "ticker": "T",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 22.55,
+      "open_high": 22.8,
+      "open_low": 22.5,
+      "open_range": 0.3,
+      "vwap": 22.57,
+      "ema200": 22.53,
+      "above_ema200": true,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.88,
+      "volume": 46565897,
       "targets": [
-        39.27,
-        40.85,
-        42.43,
-        44.01,
-        45.59
+        23.4,
+        24.0,
+        24.6,
+        25.2,
+        25.8
       ],
       "targets_hit": 0,
-      "next_target": 39.27,
-      "next_target_pct": 5.48,
-      "last_signal_time": "11:00",
-      "bars_since_signal": 59,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "11:00",
-          "price": 37.72
-        }
-      ],
+      "next_target": 23.4,
+      "next_target_pct": 3.77,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
       "active": true
     },
     {
       "ticker": "TSLA",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 349.17,
-      "open_high": 352.09,
-      "open_low": 345.33,
-      "open_range": 6.76,
-      "vwap": 348.16,
-      "ema200": 350.51,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.47,
-      "volume": 30554678,
-      "targets": [
-        365.61,
-        379.13,
-        392.65,
-        406.17,
-        419.69
-      ],
-      "targets_hit": 0,
-      "next_target": 365.61,
-      "next_target_pct": 4.71,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": false
-    },
-    {
-      "ticker": "UBER",
-      "session_date": "2026-12-11",
-      "state": 0,
-      "price": 60.38,
-      "open_high": 61.21,
-      "open_low": 59.92,
-      "open_range": 1.29,
-      "vwap": 60.43,
-      "ema200": 60.96,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.77,
-      "volume": 28752316,
-      "targets": [
-        63.79,
-        66.37,
-        68.95,
-        71.53,
-        74.11
-      ],
-      "targets_hit": 0,
-      "next_target": 63.79,
-      "next_target_pct": 5.65,
-      "last_signal_time": null,
-      "bars_since_signal": null,
-      "signals": [],
-      "active": false
-    },
-    {
-      "ticker": "UNH",
-      "session_date": "2026-12-11",
-      "state": 1,
-      "price": 341.65,
-      "open_high": 345.53,
-      "open_low": 343.23,
-      "open_range": 2.3,
-      "vwap": 342.24,
-      "ema200": 347.8,
-      "above_ema200": false,
-      "entry_price": 345.6,
-      "change_pct": -1.14,
-      "day_change_pct": -1.11,
-      "volume": 4862215,
-      "targets": [
-        350.13,
-        354.73,
-        359.33,
-        363.93,
-        368.53
-      ],
-      "targets_hit": 0,
-      "next_target": 350.13,
-      "next_target_pct": 2.48,
-      "last_signal_time": "09:40",
-      "bars_since_signal": 75,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:40",
-          "price": 345.6
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "V",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 429.19,
-      "open_high": 431.08,
-      "open_low": 425.8,
-      "open_range": 5.28,
-      "vwap": 430.76,
-      "ema200": 432.43,
-      "above_ema200": false,
+      "price": 362.44,
+      "open_high": 365.71,
+      "open_low": 355.58,
+      "open_range": 10.14,
+      "vwap": 364.7,
+      "ema200": 357.87,
+      "above_ema200": true,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 0.8,
-      "volume": 3777315,
+      "day_change_pct": 1.46,
+      "volume": 54585953,
       "targets": [
-        441.64,
-        452.2,
-        462.76,
-        473.32,
-        483.88
+        385.99,
+        406.26,
+        426.53,
+        446.8,
+        467.07
       ],
       "targets_hit": 0,
-      "next_target": 441.64,
-      "next_target_pct": 2.9,
-      "last_signal_time": "13:15",
-      "bars_since_signal": 32,
+      "next_target": 385.99,
+      "next_target_pct": 6.5,
+      "last_signal_time": "09:50",
+      "bars_since_signal": 73,
       "signals": [
         {
           "kind": "Buy",
           "time": "09:35",
-          "price": 431.24
+          "price": 369.41
         },
         {
           "kind": "Sell",
-          "time": "12:20",
-          "price": 431.15
-        },
-        {
-          "kind": "Buy",
-          "time": "13:10",
-          "price": 431.73
-        },
-        {
-          "kind": "Sell",
-          "time": "13:15",
-          "price": 431.45
+          "time": "09:50",
+          "price": 364.44
         }
       ],
       "active": false
     },
     {
-      "ticker": "VALE",
-      "session_date": "2026-12-11",
+      "ticker": "UBER",
+      "session_date": "2026-12-14",
       "state": -1,
-      "price": 10.07,
-      "open_high": 10.13,
-      "open_low": 10.01,
-      "open_range": 0.12,
-      "vwap": 10.16,
-      "ema200": 10.11,
+      "price": 60.24,
+      "open_high": 61.31,
+      "open_low": 60.52,
+      "open_range": 0.79,
+      "vwap": 60.92,
+      "ema200": 60.81,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": 0.6,
-      "volume": 70865659,
+      "day_change_pct": -1.06,
+      "volume": 19907085,
       "targets": [
-        10.37,
-        10.61,
-        10.85,
-        11.09,
-        11.33
+        62.89,
+        64.47,
+        66.05,
+        67.63,
+        69.21
       ],
       "targets_hit": 0,
-      "next_target": 10.37,
-      "next_target_pct": 2.98,
-      "last_signal_time": "15:05",
-      "bars_since_signal": 10,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:45",
-          "price": 10.17
-        },
-        {
-          "kind": "Sell",
-          "time": "09:55",
-          "price": 10.08
-        },
-        {
-          "kind": "Buy",
-          "time": "10:05",
-          "price": 10.16
-        },
-        {
-          "kind": "Sell",
-          "time": "11:00",
-          "price": 10.14
-        },
-        {
-          "kind": "Buy",
-          "time": "11:10",
-          "price": 10.19
-        },
-        {
-          "kind": "Sell",
-          "time": "12:35",
-          "price": 10.15
-        },
-        {
-          "kind": "Buy",
-          "time": "13:30",
-          "price": 10.2
-        },
-        {
-          "kind": "Sell",
-          "time": "15:05",
-          "price": 10.15
-        }
-      ],
-      "active": true
-    },
-    {
-      "ticker": "WFC",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 75.6,
-      "open_high": 76.68,
-      "open_low": 76.05,
-      "open_range": 0.63,
-      "vwap": 76.29,
-      "ema200": 77.32,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -0.59,
-      "volume": 8591781,
-      "targets": [
-        77.94,
-        79.2,
-        80.46,
-        81.72,
-        82.98
-      ],
-      "targets_hit": 0,
-      "next_target": 77.94,
-      "next_target_pct": 3.1,
-      "last_signal_time": "12:10",
-      "bars_since_signal": 45,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "10:15",
-          "price": 76.88
-        },
-        {
-          "kind": "Sell",
-          "time": "12:10",
-          "price": 76.69
-        }
-      ],
-      "active": false
-    },
-    {
-      "ticker": "WMT",
-      "session_date": "2026-12-11",
-      "state": -1,
-      "price": 124.13,
-      "open_high": 125.32,
-      "open_low": 124.34,
-      "open_range": 0.98,
-      "vwap": 125.16,
-      "ema200": 125.13,
-      "above_ema200": false,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": -0.7,
-      "volume": 12945533,
-      "targets": [
-        127.27,
-        129.22,
-        131.17,
-        133.12,
-        135.07
-      ],
-      "targets_hit": 0,
-      "next_target": 127.27,
-      "next_target_pct": 2.53,
+      "next_target": 62.89,
+      "next_target_pct": 4.41,
       "last_signal_time": "10:20",
       "bars_since_signal": 67,
       "signals": [
         {
           "kind": "Buy",
           "time": "09:35",
-          "price": 125.41
+          "price": 61.45
+        },
+        {
+          "kind": "Sell",
+          "time": "09:55",
+          "price": 61.2
+        },
+        {
+          "kind": "Buy",
+          "time": "10:10",
+          "price": 61.63
         },
         {
           "kind": "Sell",
           "time": "10:20",
-          "price": 125.67
+          "price": 61.43
         }
       ],
       "active": false
     },
     {
-      "ticker": "WULF",
-      "session_date": "2026-12-11",
+      "ticker": "UNH",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 9.26,
-      "open_high": 10.38,
-      "open_low": 9.96,
-      "open_range": 0.42,
-      "vwap": 9.44,
-      "ema200": 9.94,
+      "price": 339.83,
+      "open_high": 343.99,
+      "open_low": 341.33,
+      "open_range": 2.65,
+      "vwap": 341.1,
+      "ema200": 344.16,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -10.84,
-      "volume": 62870271,
+      "day_change_pct": -0.64,
+      "volume": 4810026,
       "targets": [
-        11.22,
-        12.06,
-        12.9,
-        13.74,
-        14.58
+        349.3,
+        354.61,
+        359.92,
+        365.23,
+        370.54
       ],
       "targets_hit": 0,
-      "next_target": 11.22,
-      "next_target_pct": 21.23,
+      "next_target": 349.3,
+      "next_target_pct": 2.79,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],
+      "active": false
+    },
+    {
+      "ticker": "USAR",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 5.4,
+      "open_high": 5.59,
+      "open_low": 5.43,
+      "open_range": 0.16,
+      "vwap": 5.45,
+      "ema200": 5.93,
+      "above_ema200": false,
+      "entry_price": 5.66,
+      "change_pct": -4.68,
+      "day_change_pct": -2.0,
+      "volume": 52310402,
+      "targets": [
+        5.91,
+        6.23,
+        6.55,
+        6.87,
+        7.19
+      ],
+      "targets_hit": 0,
+      "next_target": 5.91,
+      "next_target_pct": 9.44,
+      "last_signal_time": "09:45",
+      "bars_since_signal": 74,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 5.66
+        }
+      ],
+      "active": true
+    },
+    {
+      "ticker": "V",
+      "session_date": "2026-12-14",
+      "state": -1,
+      "price": 428.69,
+      "open_high": 430.67,
+      "open_low": 428.63,
+      "open_range": 2.04,
+      "vwap": 430.08,
+      "ema200": 431.11,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -0.19,
+      "volume": 5829026,
+      "targets": [
+        434.74,
+        438.81,
+        442.88,
+        446.95,
+        451.02
+      ],
+      "targets_hit": 0,
+      "next_target": 434.74,
+      "next_target_pct": 1.41,
+      "last_signal_time": "10:45",
+      "bars_since_signal": 62,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:45",
+          "price": 431.22
+        },
+        {
+          "kind": "Sell",
+          "time": "10:45",
+          "price": 430.08
+        }
+      ],
+      "active": false
+    },
+    {
+      "ticker": "WFC",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 73.94,
+      "open_high": 76.13,
+      "open_low": 75.49,
+      "open_range": 0.64,
+      "vwap": 74.42,
+      "ema200": 75.81,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -2.67,
+      "volume": 19102414,
+      "targets": [
+        77.42,
+        78.71,
+        80.0,
+        81.28,
+        82.57
+      ],
+      "targets_hit": 0,
+      "next_target": 77.42,
+      "next_target_pct": 4.7,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": false
+    },
+    {
+      "ticker": "WMT",
+      "session_date": "2026-12-14",
+      "state": 0,
+      "price": 122.62,
+      "open_high": 124.85,
+      "open_low": 123.41,
+      "open_range": 1.44,
+      "vwap": 122.62,
+      "ema200": 123.68,
+      "above_ema200": false,
+      "entry_price": null,
+      "change_pct": 0.0,
+      "day_change_pct": -1.51,
+      "volume": 15819573,
+      "targets": [
+        127.73,
+        130.61,
+        133.49,
+        136.37,
+        139.25
+      ],
+      "targets_hit": 0,
+      "next_target": 127.73,
+      "next_target_pct": 4.17,
+      "last_signal_time": null,
+      "bars_since_signal": null,
+      "signals": [],
+      "active": false
+    },
+    {
+      "ticker": "WULF",
+      "session_date": "2026-12-14",
+      "state": 1,
+      "price": 8.7,
+      "open_high": 9.52,
+      "open_low": 9.2,
+      "open_range": 0.31,
+      "vwap": 8.89,
+      "ema200": 9.37,
+      "above_ema200": false,
+      "entry_price": 9.53,
+      "change_pct": -8.71,
+      "day_change_pct": -8.08,
+      "volume": 64382581,
+      "targets": [
+        10.14,
+        10.76,
+        11.38,
+        12.0,
+        12.62
+      ],
+      "targets_hit": 0,
+      "next_target": 10.14,
+      "next_target_pct": 16.49,
+      "last_signal_time": "09:40",
+      "bars_since_signal": 75,
+      "signals": [
+        {
+          "kind": "Buy",
+          "time": "09:40",
+          "price": 9.53
+        }
+      ],
       "active": true
     },
     {
       "ticker": "XOM",
-      "session_date": "2026-12-11",
+      "session_date": "2026-12-14",
       "state": 0,
-      "price": 152.52,
-      "open_high": 154.75,
-      "open_low": 152.85,
-      "open_range": 1.9,
-      "vwap": 153.09,
-      "ema200": 157.23,
+      "price": 151.21,
+      "open_high": 153.66,
+      "open_low": 152.48,
+      "open_range": 1.18,
+      "vwap": 151.75,
+      "ema200": 154.19,
       "above_ema200": false,
       "entry_price": null,
       "change_pct": 0.0,
-      "day_change_pct": -1.28,
-      "volume": 13234298,
+      "day_change_pct": -1.17,
+      "volume": 9503848,
       "targets": [
-        158.55,
-        162.35,
-        166.15,
-        169.95,
-        173.75
+        156.03,
+        158.4,
+        160.76,
+        163.13,
+        165.5
       ],
       "targets_hit": 0,
-      "next_target": 158.55,
-      "next_target_pct": 3.95,
+      "next_target": 156.03,
+      "next_target_pct": 3.19,
       "last_signal_time": null,
       "bars_since_signal": null,
       "signals": [],

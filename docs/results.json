@@ -1,12 +1,12 @@
 {
-  "updated_ny": "2026-12-24 14:22:06",
-  "updated_amman": "2026-12-24 22:22:06",
+  "updated_ny": "2026-12-24 18:36:57",
+  "updated_amman": "2026-12-25 02:36:57",
   "session_date": "2026-12-24",
-  "requested": 92,
-  "scanned": 92,
+  "requested": 91,
+  "scanned": 91,
   "waiting": 0,
   "buy_count": 46,
-  "sell_count": 36,
+  "sell_count": 35,
   "active_today": [
     "AAL",
     "AMC",
@@ -20,9 +20,9 @@
     "IREN",
     "MP",
     "MSTR",
+    "MU",
     "NFLX",
     "NIO",
-    "NOK",
     "NU",
     "NVDA",
     "ONDS",
@@ -4031,7 +4031,7 @@
           "price": 774.51
         }
       ],
-      "active": false
+      "active": true
     },
     {
       "ticker": "NFLX",
@@ -4160,47 +4160,6 @@
         }
       ],
       "active": false
-    },
-    {
-      "ticker": "NOK",
-      "session_date": "2026-12-24",
-      "state": -1,
-      "price": 8.27,
-      "open_high": 8.29,
-      "open_low": 8.22,
-      "open_range": 0.07,
-      "vwap": 8.29,
-      "ema200": 8.23,
-      "above_ema200": true,
-      "entry_price": null,
-      "change_pct": 0.0,
-      "day_change_pct": 0.24,
-      "volume": 13484338,
-      "targets": [
-        8.42,
-        8.56,
-        8.7,
-        8.83,
-        8.97
-      ],
-      "targets_hit": 0,
-      "next_target": 8.42,
-      "next_target_pct": 1.87,
-      "last_signal_time": "10:15",
-      "bars_since_signal": 30,
-      "signals": [
-        {
-          "kind": "Buy",
-          "time": "09:40",
-          "price": 8.31
-        },
-        {
-          "kind": "Sell",
-          "time": "10:15",
-          "price": 8.27
-        }
-      ],
-      "active": true
     },
     {
       "ticker": "NU",

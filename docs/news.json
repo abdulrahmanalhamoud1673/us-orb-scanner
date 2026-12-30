@@ -1,9 +1,81 @@
 {
-  "updated_amman": "2026-12-29 23:36",
+  "updated_amman": "2026-12-30 04:32",
   "count": 45,
-  "up": 11,
-  "down": 14,
+  "up": 10,
+  "down": 19,
   "items": [
+    {
+      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "direction": "neutral",
+      "ts": "2026-12-30T01:31:00+00:00",
+      "amman": "04:31"
+    },
+    {
+      "title": "التضخم في الولايات المتحدة يتراجع، وGoldman Sachs تتوقع أربع خفضات لأسعار الفائدة",
+      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxNUEVHZUEwN2t1UTU3SWRuREg4NTM0cDdXbE44RVJBSkpWX2Z5bXQ3TXd6SU1xZGJEd3ZKcGo5M3FhV0hsc3RNbUItenZCc2psUUhzcUtNWHJPR190Y0hvVmp4bmlQWjhqdmo5ZzJuSXUyUDktSzB6ZTI1UmF3djUtWUpQSHRvSGMyOGt1dVhERU0wR1hwdGN2RjM0bVZSTy1hOTI2UnNFdmVGWl9XUkU3YzR1V2VYSUpfQktnTllGUm9lcl9sb3RScHZzbEpvYUxQUHI0Vi00SDJ1Rkp5a3VEbUxEb05LbFRwQlZxajVWYU9RYUhoM0duNnZmU1RiaV85d3FVV2ZKdzdXMWFCWnRwYXlQbE9DTjZDZ2U2ei1hc2xjT2NuV214NHJSUVd5YXYzS2o5aE1RS2l6OU1RbHZWblNjV05aMjBFMTZXVTRWVkR4czhjM0E0bkZaNDZBdXd4VjJFWmVDcnpicUVMTlc4NUhzdEdyQXRkTmhNNWY1a2MwaGQ3QTBpOXMwcW02dFRLaGlNTXNtN21iN3NRelFpNlNLU0pmVk50MzR3ZmFOdk1aanVKLWtENzlfY1VGOVZWc1YwdVBZbUxVd01ORzR0ejBPcldZcnltd1BqenlUSXRad25mbWJlQWpYa1M0UjRnTlN2WjlPQ1pUbFBLZkRabmtqRndHbERkU1RmTEVaa09iT2tXQmt0UU11M0hJV2MwYlp3aGZzSUxBcUdlSnU4UmFDV1I5M3BVTklqZ1RB?oc=5",
+      "source": "IDNFinancials",
+      "direction": "down",
+      "ts": "2026-12-30T01:00:00+00:00",
+      "amman": "04:00"
+    },
+    {
+      "title": "عقود الأسهم الأمريكية تتراجع بعد إغلاق وول ستريت على خسائر وسط ترقب محضر الفيدرالي",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiVnlIb0JUay1qbkg4OFg2UGZmRGZHODg1ZnZjZndBdTFaOHdlUjRTd1hFaTBRY2NlbUlTc3pfeW0wcUpjVjlfdExGQm5BQTdmV1JpNUs3TE55RU8xMWlxMU9lSzJucHNSdURVMTNHcW4?oc=5",
+      "source": "Investing.com",
+      "direction": "down",
+      "ts": "2026-12-30T00:05:00+00:00",
+      "amman": "03:05"
+    },
+    {
+      "title": "وول ستريت تتراجع بضغط من مخاوف الذكاء الاصطناعي وارتفاع العوائد",
+      "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPRFJ1M3BpYWs0SFlpSG5MM0dOY2ZBY2Z2WkpKWVNxN2trNGdaZXV6WWVUWklYcmZXSXIyR1g4UmJUUHlSenpaV0d0WHZkVUxEdUJrN2ZwWTh6UzRCbHNqNWpuVjB6R3Z1RV94cFNTaXJPaVpHeFFnUWlqMGpiemtVeDlyalY1Ukp0R0NXM0F0SnM5YTFsNmlkbllkajZwa3M2R3ktUFp4elNQTm04VG94UUl6aVV6Z0MyX3AzWHlQd3RQdEt5RkNIR0QxZW1tVUI2MG1qcktZYW03SjV6QkZrTVhON1piM1c0bXZmUnRabmVCeVlWZEtwakozWXVQcnA4U1NBQW85X0dYdE5QRzhfY0pDcWpaZ2dRTTBFeEE4ek5Nai1ZcW9JTjJwSWtBYnBlUGhmQ0VlV0hMOTI1cUZCOTRmaUhLOUhBTzBjTzItNm8wNnFYdEcwZk9WOWctNVo5OXdicnZxZXMxeUluSTN4eGR0Zng0cmhfTGRaOW50TmE4X0dFUHIwNGo0RHVocGt4TXB5T08ycDBWbFNIcXNnZThUQ3FCMDZVamQxTWdqcmotblRSdGhMNm9qYkU0REhVYTE3OHJfM1I3WDktMDc4Z25Yb1BFUl9jS3JucHJZLUZmM1VCTFNzVVlINGEyT2psblRucllxcklmNnpvbDVQR0dHR2llVC1fZ1pVd3hn?oc=5",
+      "source": "مبتدا",
+      "direction": "down",
+      "ts": "2026-12-29T23:26:34+00:00",
+      "amman": "02:26"
+    },
+    {
+      "title": "ارتفاع عوائد السندات والدولار يضغطان على أسعار الذهب",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQNkxzR1h2M3A2SlRKcGVqY0o4ako5SzBLRGJyM0ozNGVWYlZJNmdTeE04N20wejlyQlFYSllfeTVRTFdqV3EyLVl6U3dJeE53ZDZnTFBYMUl1Y1Z1UVdDUU5tZ0FONTB5RW04Mm9oX2JBV2ZMVWVrSU9iUkctajNKTHpGODAyaGwtZHZkcEdMc2pPRWVXXzZ6RFhYMHlFM2pTNElxbW5SdXJDMGdMajdtWVJ2eTJjWXZTcUFzUzhSYzFYS2pxTUlWMWlxeFpVTk9BVTVxa2JnNjF6QzB5VXRMOUVwZzc4YUhyMzdDTTRNa0M4cWtEejlLcWZ3enFOQjJjc1JMUE5xMmRNZGZmM29xb0hSOHpwXzhBUl9zVkExSklIcXdFdTFqR3BybktiejJGN1pEOGw4elYySDQ3SU5RN3lPVFJ4WEJLVVZCS3JERktHQjZZQmlONzI3b3c3bzJxWk4xZEFnb1NITzdCbkFSUnNoMTlaU21OU2ZSSTNKSEVCV0llTm90YV9tWVlPZkZVM20zWXBMOA?oc=5",
+      "source": "يلا بيزنس",
+      "direction": "up",
+      "ts": "2026-12-29T22:42:49+00:00",
+      "amman": "01:42"
+    },
+    {
+      "title": "ما بين سعر الفائدة وتحركات الدولار عالميًا.. إلى أين تتجه أسعار الذهب في مصر خلال 2027؟",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9WYkJiMEVGckNQeTlIMks5SWZoTEczM3M0YUo3b3RxLV9VS1Qzd2Q5aGhjNnhOUUpPNlZ6cVBxZmlfaDZiMkE?oc=5",
+      "source": "القاهرة 24",
+      "direction": "neutral",
+      "ts": "2026-12-29T22:01:59+00:00",
+      "amman": "01:01"
+    },
+    {
+      "title": "ستاندرد اند بورز وناسداك يهبطان وسط مخاوف الذكاء الاصطناعي وارتفاع عوائد السندات",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zR0I0N1oyV3U0MlVHYXFVY2E0RlVlc0Z0bm5aU1RlRzFsSDBJZUd6WjdaSzFxTms0ZXNucDNEM2Y0X1FZNlRRYWJzMlA4U0dsb1NkSG9FMUZCekdST2dLRkphblR0aWVKSGJTSHBNcXgyckZweEFFRlBpNmp4OTg?oc=5",
+      "source": "Reuters",
+      "direction": "down",
+      "ts": "2026-12-29T21:43:23+00:00",
+      "amman": "00:43"
+    },
+    {
+      "title": "«وول ستريت» تتراجع تحت ضغط أسهم التكنولوجيا ومخاوف الذكاء الاصطناعي",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2ZmJaTHI1cTNWdUdDQ0wtUzJZUUtGWDhkY1VFT0RCdFQtYS12VW80Y0dFMVp6SHZGWVM1bDRVTjVJWHMtMmJQbmJwcFZkSlJiazlxcnRTYlhWYnlkbGhwRl81aU9yUlZNbXBiTVV6MTlaX0p6WXVFMVpkV00?oc=5",
+      "source": "جـريـدة الوطن",
+      "direction": "down",
+      "ts": "2026-12-29T21:24:00+00:00",
+      "amman": "00:24"
+    },
+    {
+      "title": "سعر الذهب اليوم في مصر مع ختام تعاملات الثلاثاء.. عيار 21 يغلق عند 5590 جنيها",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNaF9jUjhQN1ZJREFuX010ZzFXUUlRWVRZd3VtRXJWVTNsUzlBdHkyVzdwZDNiQ3J1ekh6Q1N6X2tiYkFrZDl3NHZtU01uN3JyUldHWG8wVVlrdUJKWkhYc1JuWnNkLVk2MkxZR1VyUnk3VXRVVVFYWHJna1JHUU1mODZCajJ3UFlSckVmbzRfYUNUc3FsZmlzTXVLWHExSElqcVhpYmZDUDFWUFByRmRRZ2ZnWHdMbnRrcThBQW41VHlXZDh0WEZiUUUtY0JIWU1lRU4yWGJma3ZmUWM1R0dkcmpCbmJ6OWdwOUVncmlMU1FYUTZqOFdwYmpyZENfWllTdnZIc2N3UUZiMF9pWGRSUzd3NDQxT3JlZUhLaUY2SWpBQnpwbF9GR010cktuSkZrWjZ1aHM4R2EyLU5LbjRtcmsxZVVjYWtlSzgxRTZTUFhEM3Npc2ZLTkp2cW92Qm9LclZJQjlsUXk5dkFuRTR3NWVwTThNRlZzUVlaSDlSSHRzTG1aVm5JYW9obDJVOEJuVmFiZFpkdkljZVlhNlNVOXdCdkdQTzM0RDdfVlRoMGtacmVUeXdsTEoyVElnYW_SAboDQVVfeXFMTWVPdUcyNDdfdkJBUVJIQXJ5NldJbFN0SEZ0Y0IxeDdWN2N2TTlpcmNNcnNuQjJaUWhVamd0aVlKMTU0VUNGcjhSOGxDR2dtcXAzR20xZ0I0eGh4QS1aUUY4c01DeVUzV0Y3T0lHcGJIbmEzTk5VdjBKcE0wRWJFTHQ5UFRZUjFleVBVNFVQVG5tb3dSYlFkOTgwU2dnY0JKZHdVcHRGbXhWaWFsTFo1RnozRU03NnNPSjhXdWtZUlpJWVN6eEpMQXNmWm5ZQXNPSXJYa25udFBENGJMMDNBbFkzbWpFRElQOExndnotOGVWUmdjQnEwLWdIVUF2ZzR3QXU0RkktS1Q0V0haZGVuU1QwTllUb3JsWkV4dV9lLXl2UVNRbEVMT09WWkdrZmh5VG5BMlBNSHlobXo4NERXeUoweXE1WTl4S0szb3FUWEhFV01jUkUtNlNsb2xKWXUyYzNyVGN0SWFxdUlCQWl1LW9lN0tGb2xLVk5TcXNkeDZ4WmVCNUJMa2tMS3gwQzEzWVBwQjFBXzdyYkFHSk1rcWxfdU9TZFVMSU1PV1ZlSlZNVi1zRU9yVDJMZw?oc=5",
+      "source": "اليوم السابع",
+      "direction": "neutral",
+      "ts": "2026-12-29T21:00:00+00:00",
+      "amman": "00:00"
+    },
     {
       "title": "أسعار الذهب تهبط 39 دولارًا مع ارتفاع العملة الأميركية - (تحديث) - الطاقة",
       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPUXZqS0JOc25aWjJQUkgtSTRKT3BQZDQzS01Ccnh6ZGM5dXk1OGpHLUxWelhDdXRrTk1KMDlybXZxb2c3UVJpakM2UjJNZUF2U3NxdEtJZDZxYkVNVmpPUWdLcnl2SUVPX0VQYTVTNV9lZXQ4WGg1RW4zMngxMDdfZjZjcnRxY0lFRVBZZE51UWdwWi1aSFRLNVF5Q3FFMVRkVjBuWmwxN0Q2T3gzTGZxdGpwdHBoaXN4Qk5ocG1vOVBOcUkzMi10TU1Jck9ISGQxRkRWMDNLc2UxUFU0Nkh4TzVFcEtxakdOMFFpZ29haTZKQnpHclN2ZUlWZlVvRVlIMjFBUHRjVEMyZmhjZ3g2UmFNb29zcDl1b3pkdjZYNGVwUHNoZnhWTldfR2U1bFYzdUw3WDJral9xaUFWbkFONUlUdHFtN00ySHc?oc=5",
@@ -13,12 +85,20 @@
       "amman": "22:57"
     },
     {
-      "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "direction": "neutral",
-      "ts": "2026-12-29T19:41:00+00:00",
-      "amman": "22:41"
+      "title": "مؤشرات الأسهم الأمريكية تفتح تعاملاتها على انخفاض",
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQaWs4Q0tLdjR0YUdNSGMyalpyMzh1YWxnd0dVMHdKNmU3NHVmcllra1IxdUM2ckl3S2kxTjJVLUtEZ3B2SHVNTExseTB3WDl6UHNKaFBPUUNsNUc4bDhWSjEzVWxkR1lGS093SzhkN2tYdzZ3dWpwSHk2NEFFdy1ZZlZpdWxjRU54QW1fVEVNUGdBRk9uWXZTdlhFZmNVZEJEcGpwOTJzLV9QZFoxQW9EWUE0U3lqLVpIQzZJRG1ON3F3YmJiSmNoczRtbEJ4MU5CZGF4bUZYQjYzclNQU2pxRGtpSkVfQkkwdmphUG5ObUV0VE9BT1h2djdVVjdhallnT1JkV3VPbk5NNmNSN01tbko2eW5sb0lMNHJhOHNQRkZJNTgwbjBvS1RGM2FfREtTc29XQlZpVDJBTHAxMjJ0eE1nY3AxLVlpWVVId0xscjFPWVVxOGhZVnEtRjg0cGRnTXdtVzEtQWVIWWo3NjlwaTltOEJwVzNsQ2FaUHlHYXRiTUdQMm1mTDltMlVvNTlpRG9vYVdYODY3cjFHdFJBRjBENEs1ZExfSDJ5WEpnVnRXQQ?oc=5",
+      "source": "جريدة الشرق",
+      "direction": "down",
+      "ts": "2026-12-29T19:15:22+00:00",
+      "amman": "22:15"
+    },
+    {
+      "title": "ارتفاع السندات يذبذب «وول ستريت»",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNMFZFMzh4SUp1aHFlc1dxbkVIeEtVR2FOa1g0b1ZYTEhSRC1xZFZfa3NLeUdjdE1pUlAySFdlUHBPWUdnVEw4REVhczdESGFpVnZMWkVoMG1WRHUxVHBndmVrSHRQcEdnY01GRk1LS0FJZEotMUctZjgycnlEMGV0R2oxaTFaTjZZX1VWNzBFMzN6ZXpJLTFBbzlpUjM3ZVNnX1Nsd0RGTkgyc2dvSUFackxwZGdTZmpPZmcxUk9lNnhObzMwa0tkYmVnemRkWUdPMDR2LWlVZ3JTclg2NDRoLWJNbUxRWmRjeklwRFRweDF5RFhSck9VYU9kWXp5MUYyOEh4YURyakZoM01rTDNDT1pqNmQ4NjlGMjA5NkVPN3ZtVEVhNmdCakczTHZNWDZVZWZfMmhBOFNwb3JXZFg1OE1wR0x1ajZPZ0FsRW13YXFCX2ZPUlFLX0NrWE1VWnc2MXVKLXd4ZjdMUGdQX3ZfZ3lmZjl6T0FKMVd6QWYyNl9nWlBnZHM3SDR2dzNqaDNRd3VEcTRoVk81RGZuLUpUM2g5cW1QWmpQb3RYNDN6ME9rQWdILWE4X0k3M092bmVwUFdGVGxsSTVfWmxNSU5YR3l3NnZNWVRkMi1Ga0ZEYw?oc=5",
+      "source": "صحيفة الخليج",
+      "direction": "up",
+      "ts": "2026-12-29T19:12:03+00:00",
+      "amman": "22:12"
     },
     {
       "title": "تراجع «وول ستريت» وأطول سلسلة مكاسب لمؤشر ستوكس في 19 شهراً",
@@ -77,14 +157,6 @@
       "amman": "20:18"
     },
     {
-      "title": "أرضية الفضة عند 40 دولارًا تواجه بنك الاحتياطي الفيدرالي الذي يشير إلى رفعين إضافيين العام المقبل",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3JBeHViR0RtS0dUTWZ4Rm5lZ2tuM3l3WWwyanR4REZvUV9xMEdrYUxYOTk3SkdlcDRvdzQ3NnlWNFN6MUxpbnFHbjA0X3JncGdnT053NXAxYmZKR0pMRkF0REJRR3NIVENmR1lQZmkzekV4Y05TX2RaWXpCbExxMF9yUVlKM3lsWWpKbDZMWFdQY00yTHNsb0lIemx4aFBwbUQ3NFgyazBsV2dPLVREVC1MbGNvbHBmZlpV?oc=5",
-      "source": "FXStreet",
-      "direction": "neutral",
-      "ts": "2026-12-29T17:10:38+00:00",
-      "amman": "20:10"
-    },
-    {
       "title": "سعر الذهب اليوم في مصر.. عيار 21 يفقد 15 جنيها ويتراجع إلى 5590 جنيها",
       "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQVU1EVnZ4YzBDUVQ0REkzbmVwTldleHhjS1NEWnkzcXAwdF9YdHVsRzRnLS1fSEJ4c2ttMGpqajc1eWp6bHNKY0tEd2ZJendwdllsLVJqbl9LOVY0NTZ0dWtqNzc4WDBXcm1ILVE0YVhYUWNFUXZRNUhPR0g1Qy04MnVBaGFVV0Z2c2tieHI3OVFrZnVNY0UxNTR6cmpaNXJLME1hSkpaSFJuZEdzR21YTHJYSFBxYVZaUUpyR2xfVF9fOGh0ZndwZzIyNW9fa2EyaGlJbkt1NmR3V0daTUtoeURfQWd3Q3VILVhIQ3YzNk1TX2llRGNfZVU2cGNOS1pBeV9BcWhTS040UEJtRkFvVE41UktDek5tdVd3ak8yQ1hzZUJzXzY3dHMxU3VxTEpMeXRaSWljOTlDYnZWUkJJbWdZbTNKY2FjZGpUZ2tkWWwxZzFwNEF5OHN1c25KLXZWbUFRTtIB3wJBVV95cUxNcmg3R0gtdTdmWndJQXdUeGkyMldXVmxfcWFoQk5LRzYwMk10V3FySWFsRlc4UUdYVktIZmdjVVpOcmo2MXNOZlAyYnM2RlV5eFJaNE5fenFaX1dpamFfZ0JublZTSnM4VjBmblZHZUtPd0JzVHNXdk4tTlRnWHhSTU5oajh1eV9jN3BDU09UbF8za2E1SmJQUE5fV0lockg2WkFHdV9wZGp4bERoQTB3MEJpQ1NyaWdFSzFIQlNHSFFKNmFZZ2JoQTd0WnNBU0FtQ0xJY2loTmU4NVVQWjB2RHNGbjIzR08xTWM3b20xS2ZxX2pFTnNkSnN5TVFJcjBpZjNzeWVMV3lTY0dOQy16T2FiUURKQTZmMUczdm5ZX2FLV2c0aTM4X2FJa0FsbEtTMnQzTnV3XzNFZGFQdUUza0M4SDJva2FqWDB0cXdMel9UWnB4eE40dnpNaVZ4bWs?oc=5",
       "source": "اليوم السابع",
@@ -101,36 +173,12 @@
       "amman": "19:44"
     },
     {
-      "title": "ارتفاع السندات يذبذب «وول ستريت»",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNMFZFMzh4SUp1aHFlc1dxbkVIeEtVR2FOa1g0b1ZYTEhSRC1xZFZfa3NLeUdjdE1pUlAySFdlUHBPWUdnVEw4REVhczdESGFpVnZMWkVoMG1WRHUxVHBndmVrSHRQcEdnY01GRk1LS0FJZEotMUctZjgycnlEMGV0R2oxaTFaTjZZX1VWNzBFMzN6ZXpJLTFBbzlpUjM3ZVNnX1Nsd0RGTkgyc2dvSUFackxwZGdTZmpPZmcxUk9lNnhObzMwa0tkYmVnemRkWUdPMDR2LWlVZ3JTclg2NDRoLWJNbUxRWmRjeklwRFRweDF5RFhSck9VYU9kWXp5MUYyOEh4YURyakZoM01rTDNDT1pqNmQ4NjlGMjA5NkVPN3ZtVEVhNmdCakczTHZNWDZVZWZfMmhBOFNwb3JXZFg1OE1wR0x1ajZPZ0FsRW13YXFCX2ZPUlFLX0NrWE1VWnc2MXVKLXd4ZjdMUGdQX3ZfZ3lmZjl6T0FKMVd6QWYyNl9nWlBnZHM3SDR2dzNqaDNRd3VEcTRoVk81RGZuLUpUM2g5cW1QWmpQb3RYNDN6ME9rQWdILWE4X0k3M092bmVwUFdGVGxsSTVfWmxNSU5YR3l3NnZNWVRkMi1Ga0ZEYw?oc=5",
-      "source": "صحيفة الخليج",
-      "direction": "up",
-      "ts": "2026-12-29T16:12:19+00:00",
-      "amman": "19:12"
-    },
-    {
-      "title": "الذهب يستقر عالميًا عند 3587 دولارًا للأوقية وسط ترقب محضر الفيدرالي",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mUWE4SmhHQzc2ZGxDNm5DeW42NVFtZ2gtNGFHa3RPVU4wcGMxT2FhUER3Z244a092X3M3dWJ1azZxMExvbGc?oc=5",
-      "source": "القاهرة 24",
-      "direction": "neutral",
-      "ts": "2026-12-29T16:12:13+00:00",
-      "amman": "19:12"
-    },
-    {
       "title": "الدولار يتراجع مع ضعف التداولات وترقب توجهات الفيدرالي بشأن الفائدة",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCVDJ6Vm5zM0NBaDNGaGJjS3JnQ3NCQ1ZWQzJ0Q09ydlkwVlJkZXVMRmFpbTQ0ZzBrQndFcXVrWU1OWFlOeVE?oc=5",
       "source": "القاهرة 24",
       "direction": "down",
       "ts": "2026-12-29T16:06:45+00:00",
       "amman": "19:06"
-    },
-    {
-      "title": "مؤشرات الأسهم الأمريكية تفتح تعاملاتها على انخفاض",
-      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQaWs4Q0tLdjR0YUdNSGMyalpyMzh1YWxnd0dVMHdKNmU3NHVmcllra1IxdUM2ckl3S2kxTjJVLUtEZ3B2SHVNTExseTB3WDl6UHNKaFBPUUNsNUc4bDhWSjEzVWxkR1lGS093SzhkN2tYdzZ3dWpwSHk2NEFFdy1ZZlZpdWxjRU54QW1fVEVNUGdBRk9uWXZTdlhFZmNVZEJEcGpwOTJzLV9QZFoxQW9EWUE0U3lqLVpIQzZJRG1ON3F3YmJiSmNoczRtbEJ4MU5CZGF4bUZYQjYzclNQU2pxRGtpSkVfQkkwdmphUG5ObUV0VE9BT1h2djdVVjdhallnT1JkV3VPbk5NNmNSN01tbko2eW5sb0lMNHJhOHNQRkZJNTgwbjBvS1RGM2FfREtTc29XQlZpVDJBTHAxMjJ0eE1nY3AxLVlpWVVId0xscjFPWVVxOGhZVnEtRjg0cGRnTXdtVzEtQWVIWWo3NjlwaTltOEJwVzNsQ2FaUHlHYXRiTUdQMm1mTDltMlVvNTlpRG9vYVdYODY3cjFHdFJBRjBENEs1ZExfSDJ5WEpnVnRXQQ?oc=5",
-      "source": "جريدة الشرق",
-      "direction": "down",
-      "ts": "2026-12-29T15:45:00+00:00",
-      "amman": "18:45"
     },
     {
       "title": "الأسهم الأميركية تتذبذب والسندات تتراجع ترقباً لمحضر اجتماع \"الفيدرالي\"",
@@ -179,14 +227,6 @@
       "direction": "down",
       "ts": "2026-12-29T13:42:34+00:00",
       "amman": "16:42"
-    },
-    {
-      "title": "عائد السندات الأميركية يتجه لإنهاء 2026 فوق 5% لأول مرة منذ 25 عاماً",
-      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOU1BfQmpPT2RrVXFDSEdFZDViSnpNMzc3X1RXSzI2LXFrZkZCMTc5T1l3dFFma2RGcFBfZDBuRUFtVVBReVVnX1FuandlMmlYVnBnNC03X084V1RUWTV0WGVsMzROajMxcF9SQW5zc21udl8wbmNIOXNtLVFCNFNUTWpvT3RWWEwxTVFfV29NX2tENzZJOEtGVlM3b29GRlI1VElpZ2tCa2N0VjdpelJ1YldPSm4wZW00eWw2SXR4aE1SWHJNV0k2OTZlTXRsU056WkhjZGNudlBSLW1lUGFaOEZSYjAwRU1neDh1TWZwMVZkbzlEdzZRNDNfN1RILTBLZGFTZnlfN2NuNVdrTVlfMC12MlFtSXBJZU40SzhWUTczcU5sdEd0VE90YVhlRVdRLWpCbmlLc0t1d05UOHRkNzQ4UEpIbEUyeWlGLWRsM3ppclRIN2JfY2piaUJHbWZ6dEZHTEo3SmZIOEkyU2tibVJDMUNGMEZhQjZIaHB4Ry1mRHlRX1hzR2FCZmljY2lkcjlqVDhYSXUwT2g2Nks2dmxWa1luWTNlbEpuYkRtY1o1SVRkN2pCd0E0VTMta3RvM3YzY1pJMFh2TzlLYmNFalh3cVQxWkVVZUtCcnljRkRXak44Y2pVMTA3ZlZaaFo4ZGU1OUl3?oc=5",
-      "source": "CNN الاقتصادية",
-      "direction": "neutral",
-      "ts": "2026-12-29T13:20:43+00:00",
-      "amman": "16:20"
     },
     {
       "title": "التضخم وارتفاع الفائدة يطاردان ترامب فى 2027.. ما القصة؟",
@@ -285,14 +325,6 @@
       "amman": "11:30"
     },
     {
-      "title": "الذهب يرتفع مع اقتناص المستثمرين للفرص وترقب محضر الفيدرالي",
-      "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxOLUZHbmZVOWxTYTVaUGticGtGX1JkZlo0SDhuMU84Sk9qcUh3czlocHN0SlQ2aVE1YmZnV2d6a1BUREpJWXpjTzhWekZ6cTRXTlA5WTY3WjFmYWdWekZTVTRjeURIb2M3Nnl2amxlMHNZd0R0ODVTWUZyMmxsSWt1NmJjSXJNeVNya2szYk5iSTdCa0tTSmJsUmpYcEYyZGVwYmFXZzQzNFVmYXRFcmotcVYxTEwwYkplRGlhUzYtR05lMGswcy1sUjM3RXU0U1NYRmt0Rk9lb3czRU5YWW80bDBnR0VMTXduQXZDMnRBakd4OFB1cnczOFJSNHM1U3lQRXhnOHNVZXVuOUJPTjNzMjZ5X3FEcXQwTzVsY09UNWNvYnl4WWN1SklOQlFEa3hhU25sNmZOZWxVLXFhT0czU2loRmxMdzFiZ2wxWmV2Q2ZsaE5wazdOajRxS0ZNTlJuc2ZEMlktSG5XczBqeTVtVUdMWmJYSjdlXzZGOVJWbDY3LThreVVod0JsTVQ0Zk5KOC1LYk1WZ1RuTVFPSjdWcFFRRFNyeVRZNGhRWUNoRS1wQTIyRmRybzRDSVRhcDVSRVEwWl8tSDY4dFp4WmVxWFJfN05jWVRNYmRIdTM4N3ZJblk3OTdLemdLTjU2TThnbnJCNTdrNGZaY3cybEZpa0ZsZkR6VjZxZTU3dDM4NnR5YnhUNEhqVEJ0X3NzelhjYVFmQjd2YVlvMHFHZ3Byam51UmxzLVZxQ3o4UGdUTndYQVdQSFV6SkU4bW54YnB6d1luQ3VuWjdUNkhTV0lIN21EMlBxNFprSml0Q29zNzFObE5aMWRlWlZBT08yenc00gFTQVVfeXFMTTBWY3JPRFpVYXpNakZnM1haYS01dXVGT0VZSlRvcnZnQUFBWVEwMXhQNUE0cG5nX0JUbnE4RW1oZDU2RFFHY3l3bUw4ZW9aNDN6bWs?oc=5",
-      "source": "alyaum",
-      "direction": "up",
-      "ts": "2026-12-29T08:18:00+00:00",
-      "amman": "11:18"
-    },
-    {
       "title": "الذهب يرتفع مع ترقب محضر اجتماع الاحتياطي الفيدرالي",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjRjR5dExWa1NFbmhGZ241ZFNEZWF1ck1VOEdoTXNSMWlfOWo0clE3UWlYQmpVdzlMYTVsWGVfcUUyV1hXbWc?oc=5",
       "source": "المصدر",
@@ -331,38 +363,6 @@
       "direction": "neutral",
       "ts": "2026-12-29T07:24:43+00:00",
       "amman": "10:24"
-    },
-    {
-      "title": "أسعار الذهب ترتفع 29 دولارًا مع ترقب بيانات أميركية - الطاقة",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNai1fbWdacW5BeEpyY04zOXpqbW50WExKSHZDUElTaVJKVXRPSlAzTjFfNUJGQmFQNGh5dkw4ZHZuNEo0MjBOQk44TmVlRjVGYTVoZzRuRTZTbkFoSTRDTlJOdXhESDdqVU1HdXlNRzVQZ3diZjJ6UGRNbGRMczYtb0ZRemtyMHZfN09KZFJObUlRU0FicjZ0TjdjTWNObi03Mlo2SDBKUHZRLThWM2RIbHVtem5oYU0wX0hGVkZSOEhzUDJ3MzJpbXZsQmFjTGp1X0JIWW5nNHE2MGg0QzVEMHNaMk51TG9NSHB6UjRwemVQZi1vWDR0MkxPVWg1YWZVbHBBdlNrR3Vhak5UQTNDM2F4X0xVVWx0eW03b1dvYVg1MGwwNm5wRmxlc0lfVXJiRjRITkxvNnU0YW5jOWxFQXRpQ3hRWDJjSVE?oc=5",
-      "source": "أول منصة عربية متخصصة في أخبار الطاقة",
-      "direction": "neutral",
-      "ts": "2026-12-29T07:14:13+00:00",
-      "amman": "10:14"
-    },
-    {
-      "title": "أسهم الرقائق تقود مكاسب الأسواق الآسيوية رغم خسائر وول ستريت",
-      "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNazlZSU4xMmx1WjduVy05TnpXN2tkWFRiWlJRdVZVajVVbmkyWGM0ckVfdmlRc1U5UjJWNmpscHNhQjJiSmpWanhmUHlvYWJPSzBjeHpGZUdCaXdRVnQxMGxjZWtIdlNWcDh3d2VwZ21jX2VpUXVLVWhNb0thMkp4YldTLV9VTDAyTmhobDhNVXZRdWlmLUVEM1pta2NPS2dweVctU3ZpR0pSUF9LeXNKYUZLNTRva0duNzRacEdvSjJHNTVZN1ZEQjFOdjVuemlCVEFXTnFMcEhBWGhJWm9PNHVwMnAyaXFabHhDMTJ1YXhQNDU2ZVFFcE1uUkYzby1VeERPREJxWTRMcTdaTTdScEVjUDh2UlVoVU5tMGNHUjNKMjhxeHgxN1cxcWw5Nkt4My1rbkV1dzlUVWhZU1doZ0NYc09reEVteGNkWElsenNtMi1ob1UxbGJzQTRUczRaRExPazdPdkxlX2lVWTVMQUgwQ04ybzI0WV9vTkVaR3F6UnFmWXd3LUZIYmRUQ0lOZ0NUeHRCU3ZPa0FoYWRxYWZZWnNESkRzVy1pZ2o3SExscFNId0wwaEhIQ2JrWTNEQ2NnNndZQi15M0t0aTMxUHdqSHdaME9yUVo3UEk4dFBwcEFYeEk3akc3anNKVVpU?oc=5",
-      "source": "موقع 24",
-      "direction": "neutral",
-      "ts": "2026-12-29T06:57:25+00:00",
-      "amman": "09:57"
-    },
-    {
-      "title": "الذهب يرتفع مع توقف موجة صعود الدولار الأميركي",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNRnl2azJDNlNNY3BFQTZaWHJhaHROM2xja3B5QlRiMHJfUm9FUjJ5SGlXclVXLWJZQV9IRV9SZjBMR01PeTJIenRJdy1lZ2VNcmFVQmx3TkJ0Q1RHb1VQcFQwM2dueXU4LWE2SF9lUHVtZS0zek8xZktSMTNMcTJ2VjMwS25hOUVwZDBrMTlFbDAwZHE5cGNvZkVucHl1aW5XTUVBWEJ0NVZ4NnRPZW0zaVlLUGU4U1ItcHpvZ2d1NjJVT3pQbzM2czVCLVVjQ1lraUpuMjJidUpwcmRKcEthX1JVbmFiN0FQVGxWZ2h5cW51YWk5STBMY1VkVFJuV2VrMEhuMW9qNHVQbm4wSGpDcFd5TzdmM0NYX2o0ek1QTW1tTnd0TkVUc05ka3lwd1MySHBxajY0cmExM1V1QzA3OVpZYzlUYWNvb1lOd2FjUU03Q1BPdnUwLUpuSWhfZkxYNkRHaGJVZkZ3QWxvcnlTc3lqaGJDSmNNejcxX3dfTDZKeDRyYVl5V3Z1TzZEQkdXXzJJckgwVzlvaXllT2tNY0hJTUFkZw?oc=5",
-      "source": "CNN الاقتصادية",
-      "direction": "up",
-      "ts": "2026-12-29T06:01:16+00:00",
-      "amman": "09:01"
-    },
-    {
-      "title": "الذهب يتنفس الصعداء.. ويترقب اختبار الفائدة",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMakRLWk9kMGdjalZhV1VVMTFRcnBRbnh6Q050REQ4ZDhORXZOTnlMSlE5RHloQ1dkSEd4Ul9aYmJLWmFrSlhMRzN1djdtZlphOEhSTWdJNUFBTkhkeEE?oc=5",
-      "source": "إرم بزنس",
-      "direction": "neutral",
-      "ts": "2026-12-29T04:48:23+00:00",
-      "amman": "07:48"
     }
   ]
 }
